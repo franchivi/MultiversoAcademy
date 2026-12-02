@@ -66,6 +66,7 @@ export function Navbar() {
       ]
     : [
         { href: "/", label: "Catálogo de Cursos", icon: Layers },
+        { href: "/courses/ia-gestoria-seguros", label: "IA Gestoría Seguros", icon: BrainCircuit },
         { href: "/courses/curso-1", label: "Curso Cuidador/a 2026", icon: BookOpen },
       ];
 

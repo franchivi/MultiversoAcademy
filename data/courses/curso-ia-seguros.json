@@ -1,0 +1,1269 @@
+{
+  "id": "ia-gestoria-seguros",
+  "slug": "ia-gestoria-seguros",
+  "title": "IA desde Cero para Gestorías de Seguros",
+  "subtitle": "Conceptos clave, privacidad y aplicaciones prácticas en oficina para profesionales sin experiencia en informática",
+  "description": "Curso práctico y sin tecnicismos diseñado por Multiverso IA para equipos de gestorías y corredurías de seguros que empiezan desde cero con la Inteligencia Artificial. Aprende qué es la IA en lenguaje cotidiano, cómo pedirle tareas bien, cómo proteger los datos de tus clientes (RGPD) y cómo usarla hoy mismo en pólizas, renovaciones, siniestros, atención al cliente y organización diaria.",
+  "category": "IA & Empresas (Seguros)",
+  "courseType": "profesional",
+  "status": "active",
+  "bannerBadge": "Nuevo · Nivel Inicial (Sin Informática)",
+  "iconName": "BrainCircuit",
+  "totalTopics": 10,
+  "totalQuestions": 30,
+  "estimatedHours": 18,
+  "targetExam": "Profesionales de Gestorías y Corredurías de Seguros (Nivel 0)",
+  "studyPlan": [
+    {
+      "week": 1,
+      "topics": "Temas 1 a 3",
+      "focus": "Perder el miedo a la IA: entender cómo funciona con ejemplos de oficina, dominar el diccionario básico y aprender la fórmula R-C-T-F para pedirle cosas bien."
+    },
+    {
+      "week": 2,
+      "topics": "Temas 4 y 5",
+      "focus": "Trabajar con seguridad: reglas de oro de privacidad y RGPD (anonimizar datos de clientes en 30 segundos) y elegir 1 o 2 herramientas sin agobiarse."
+    },
+    {
+      "week": 3,
+      "topics": "Temas 6 a 8",
+      "focus": "Aplicación real en la mesa de trabajo: emails y WhatsApp a clientes, lectura rápida de condicionados y comparativas, y apoyo en la tramitación de siniestros."
+    },
+    {
+      "week": 4,
+      "topics": "Temas 9 y 10",
+      "focus": "Organización, Excel sin saber fórmulas, primeros pasos en automatización y plan personal de 30 días para ahorrar horas cada semana."
+    }
+  ],
+  "practicalScenarios": [
+    {
+      "id": "ia-scen-1",
+      "title": "Explicar una Subida de Prima en Renovación sin Perder al Cliente",
+      "topicId": "tema-6",
+      "topicTitle": "Tema 6: Atención al Cliente por Email, Teléfono y WhatsApp",
+      "description": "Un cliente escribe enfadado por WhatsApp porque su seguro de hogar ha subido 45 € este año. Usa la fórmula R-C-T-F (sin poner su nombre real ni póliza) para redactar una respuesta empática, clara y breve que explique el ajuste por IPC/costes de reparación y le ofrezca revisar coberturas o alternativas antes del vencimiento.",
+      "tag": "Atención al Cliente"
+    },
+    {
+      "id": "ia-scen-2",
+      "title": "Anonimizar un Parte de Siniestro Antes de Pedir Ayuda a la IA",
+      "topicId": "tema-4",
+      "topicTitle": "Tema 4: Privacidad, RGPD y Datos de Clientes",
+      "description": "Antes de pegar un correo o parte amistoso en un chat de IA público, aplica el filtro de 30 segundos: sustituye nombres por 'Cliente A' y 'Tercero B', elimina NIF, teléfonos, matrículas, IBAN y direcciones exactas. Así obtienes un borrador perfecto sin exponer ningún dato protegido por el RGPD.",
+      "tag": "Privacidad & RGPD"
+    },
+    {
+      "id": "ia-scen-3",
+      "title": "Traducir un Condicionado de 50 Páginas a 5 Puntos Claros para el Cliente",
+      "topicId": "tema-7",
+      "topicTitle": "Tema 7: Lectura Rápida de Pólizas, Condicionados y Comparativas",
+      "description": "Sube un condicionado general genérico (sin datos personales del cliente) a NotebookLM o a tu asistente y pide: 'Explícame en lenguaje sencillo qué cubre por daños por agua, qué exclusiones habituales existen y qué significa la franquicia en este documento'. Verifica siempre los importes en el PDF original.",
+      "tag": "Pólizas & Condicionados"
+    },
+    {
+      "id": "ia-scen-4",
+      "title": "Ordenar un Siniestro Caótico y Crear Checklist de Documentos",
+      "topicId": "tema-8",
+      "topicTitle": "Tema 8: Apoyo en la Gestión de Siniestros y Reclamaciones",
+      "description": "Un asegurado te envía tres mensajes desordenados contando una fuga de agua que afecta al vecino de abajo. Pega el relato anonimizado y pide a la IA: 1) cronología limpia para abrir el expediente, y 2) lista de verificación (fotos, vídeo, factura de fontanero, datos del vecino) para enviar al cliente por WhatsApp.",
+      "tag": "Gestión de Siniestros"
+    },
+    {
+      "id": "ia-scen-5",
+      "title": "Comparativa Visual de 3 Presupuestos de Auto o Comercio",
+      "topicId": "tema-7",
+      "topicTitle": "Tema 7: Lectura Rápida de Pólizas, Condicionados y Comparativas",
+      "description": "Copia las coberturas clave de tres compañías (Aseguradora A, B y C) y pide una tabla comparativa pensada para un cliente sin conocimientos de seguros, añadiendo una fila final de 'Qué tener en cuenta antes de elegir'. Revisa cada cifra antes de enviarla.",
+      "tag": "Comercial & Renovaciones"
+    },
+    {
+      "id": "ia-scen-6",
+      "title": "Crear Alertas de Renovaciones en Excel sin Saber Fórmulas",
+      "topicId": "tema-9",
+      "topicTitle": "Tema 9: Organización de Oficina, Excel y Gestión Documental",
+      "description": "Describe a la IA tus columnas ('Columna B tiene la fecha de vencimiento') y pídele paso a paso la fórmula exacta y el formato condicional para que Excel pinte en rojo las pólizas que vencen en los próximos 30 días y en amarillo las de 60 días.",
+      "tag": "Oficina & Excel"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod-1",
+      "title": "Módulo 1: Fundamentos de la IA sin Tecnicismos",
+      "description": "Entiende qué es la Inteligencia Artificial en lenguaje de oficina, domina las palabras clave que oirás a diario y aprende a darle instrucciones claras para obtener resultados útiles desde el primer minuto.",
+      "topics": [
+        {
+          "id": "tema-1",
+          "title": "Tema 1: ¿Qué es realmente la Inteligencia Artificial? (Explicado para no informáticos)",
+          "order": 1,
+          "description": "Descubre cómo funciona la IA con metáforas cotidianas, en qué se diferencia de Google y qué tareas puede hacer (y cuáles no) dentro de una gestoría de seguros.",
+          "estimatedMinutes": 20,
+          "difficulty": "Básico",
+          "legalReferences": [
+            "Concepto de IA Generativa",
+            "Supervisión humana en la mediación de seguros"
+          ],
+          "summaryPoints": [
+            "La IA generativa no es un robot con conciencia ni una base de datos mágica: es un asistente de texto entrenado leyendo millones de documentos que predice la respuesta más útil.",
+            "Imagínala como un becario muy rápido, educado y disponible 24 horas: redacta borradores y resume textos en segundos, pero SIEMPRE necesita que un profesional revise su trabajo.",
+            "Google te da enlaces para que tú busques y leas; una IA conversacional (ChatGPT, Claude, Gemini) redacta, resume, compara y adapta el texto directamente a lo que le pides.",
+            "La IA brilla en tareas de lenguaje (emails, resúmenes, comparativas, checklists), pero NO sustituye tu criterio profesional ni tu trato humano con el cliente."
+          ],
+          "sections": [
+            {
+              "id": "t1-s1",
+              "title": "1.1 La metáfora del becario súper rápido (adiós al miedo técnico)",
+              "content": [
+                "Cuando escuchas hablar de Inteligencia Artificial, es normal pensar en programación compleja, código o ciencia ficción. Sin embargo, para usar la IA moderna en una gestoría de seguros NO necesitas saber informática: solo necesitas saber escribir o hablar en español.",
+                "La mejor forma de entender qué es una herramienta como ChatGPT, Claude o Gemini es imaginar a un becario recién llegado a tu oficina. Ha leído millones de libros, cartas, manuales y correos, escribe a una velocidad increíble y nunca se cansa. Pero hay un detalle crucial: no conoce a tus clientes personales, no tiene experiencia real en tu correduría y, si no le explicas bien lo que quieres, puede improvisar.",
+                "Por eso, tu papel cambia para mejor: en lugar de empezar cada correo, resumen o informe desde una hoja en blanco, le pides un primer borrador a tu asistente y tú te dedicas a revisar, ajustar el criterio asegurador y cuidar la relación con el cliente."
+              ],
+              "callout": {
+                "type": "key_point",
+                "title": "Regla mental para empezar con buen pie",
+                "content": "No trates a la IA como una calculadora infalible ni como un oráculo. Trátala como un ayudante junior brillante: dale contexto claro y revisa siempre el resultado antes de enviarlo a un cliente o a una compañía."
+              }
+            },
+            {
+              "id": "t1-s2",
+              "title": "1.2 ¿En qué se diferencia de buscar en Google?",
+              "content": [
+                "Mucha gente que empieza utiliza ChatGPT exactamente igual que Google: escribe dos palabras sueltas como 'carta subida seguro' y espera un milagro. Esa es la razón principal por la que muchos piensan al principio que 'esto no sirve para mucho'.",
+                "Google funciona como un bibliotecario que te señala diez estanterías (enlaces a páginas web) para que tú entres, leas y saques tus conclusiones. Una IA generativa funciona como un redactor sentado a tu lado: si le explicas la situación ('tengo un cliente de seguro de hogar al que le sube la prima un 8% y quiero explicárselo con tacto por WhatsApp'), te entrega el mensaje ya redactado, adaptado al tono y longitud que necesitas."
+              ]
+            },
+            {
+              "id": "t1-s3",
+              "title": "1.3 Qué hace MUY BIEN la IA en una gestoría y qué NO debe hacer sola",
+              "content": [
+                "Lo que la IA hace de maravilla en tu día a día: redactar correos difíciles con empatía, traducir jerga aseguradora ('infraseguro', 'carencia', 'regla proporcional') a español sencillo, resumir condicionados extensos, preparar listas de documentos para siniestros, ordenar notas desordenadas de una llamada o crear tablas comparativas claras.",
+                "Lo que la IA NO sabe hacer ni debe decidir sola: confirmar si un siniestro concreto está cubierto sin leer la póliza particular del cliente, calcular tarifas reales de una aseguradora en tiempo real, dar asesoramiento jurídico vinculante o enviar comunicaciones automáticas sin revisión cuando hay un conflicto delicado."
+              ],
+              "callout": {
+                "type": "trap_warning",
+                "title": "Error típico de principiante",
+                "content": "Creer que porque la IA escribe con mucha seguridad y buena ortografía, todo lo que dice es cierto. En seguros, un dato mal interpretado sobre una franquicia o una exclusión puede costar un disgusto serio: tú siempre tienes la última palabra."
+              }
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Inteligencia Artificial Generativa",
+              "definition": "Tipo de IA capaz de crear contenido nuevo (textos, correos, tablas, resúmenes, imágenes) a partir de las instrucciones que le das en lenguaje normal."
+            },
+            {
+              "term": "Modelo de Lenguaje (LLM)",
+              "definition": "El 'motor' que hay detrás de herramientas como ChatGPT, Claude o Gemini. Está especializado en entender y redactar lenguaje humano con fluidez."
+            },
+            {
+              "term": "Asistente de IA / Chat",
+              "definition": "La pantalla donde conversas con la IA escribiendo mensajes, igual que en un chat de WhatsApp, para pedirle borradores, resúmenes o ideas."
+            }
+          ],
+          "mindsets": [
+            "No necesitas saber programar: si sabes explicar una tarea a un compañero nuevo de oficina, ya sabes la base para usar IA.",
+            "Usa la IA para eliminar el síndrome de la hoja en blanco, no para delegar tu responsabilidad profesional.",
+            "Empieza por tareas cotidianas y de bajo riesgo (redactar un correo educado, resumir notas) antes de pasar a tareas complejas."
+          ]
+        },
+        {
+          "id": "tema-2",
+          "title": "Tema 2: El Diccionario Básico que Todo Gestor Debe Conocer",
+          "order": 2,
+          "description": "Las 8 palabras de IA que oirás en cursos, noticias y reuniones, explicadas sin jerga informática y con ejemplos reales de correduría.",
+          "estimatedMinutes": 20,
+          "difficulty": "Básico",
+          "legalReferences": [
+            "Vocabulario esencial de IA en oficina",
+            "Detección de alucinaciones en textos aseguradores"
+          ],
+          "summaryPoints": [
+            "Prompt = la instrucción o petición que le escribes a la IA. Cuanto más clara es la instrucción, mejor es la respuesta.",
+            "Alucinación = cuando la IA se inventa un dato, una cobertura o un artículo de ley con total seguridad porque intenta sonar convincente.",
+            "Ventana de contexto = la 'memoria a corto plazo' de ese chat concreto; si la conversación es muy larga, puede empezar a olvidar lo del principio.",
+            "Automatización y Agente = pasar de copiar y pegar a mano a que herramientas conectadas realicen pasos repetitivos (como avisos de renovación) por ti."
+          ],
+          "sections": [
+            {
+              "id": "t2-s1",
+              "title": "2.1 Las 4 palabras que usarás cada semana: Prompt, Contexto, Tokens y Alucinación",
+              "content": [
+                "1) Prompt: simplemente es el mensaje o instrucción que le escribes a la IA. No es nada técnico. Decirle 'redacta un correo recordando que el seguro de coche vence el día 15' ya es un prompt.",
+                "2) Ventana de contexto: es la mesa de trabajo o memoria temporal de la conversación actual. Todo lo que escribes y los documentos que subes en un mismo chat están 'encima de la mesa'. Si empiezas un tema totalmente distinto (por ejemplo, pasas de un siniestro de hogar a una campaña de seguros de vida), conviene abrir un chat nuevo para que no mezcle información.",
+                "3) Tokens: es la unidad con la que la IA mide el tamaño del texto (aproximadamente, 1.000 tokens equivalen a unas 750 palabras, algo más de una página y media). Solo te importa saberlo para entender por qué a veces no puedes pegar un documento gigantesco de golpe en versiones básicas.",
+                "4) Alucinación: es el concepto MÁS importante para una gestoría de seguros. Ocurre cuando la IA no sabe una respuesta exacta pero, en vez de decir 'no lo sé', se inventa un número de ley, una cobertura o una fecha con un tono súper profesional."
+              ],
+              "callout": {
+                "type": "trap_warning",
+                "title": "Cómo detectar una alucinación en 10 segundos",
+                "content": "Desconfía siempre cuando la IA cite cifras exactas, artículos concretos de la Ley de Contrato de Seguro, porcentajes de indemnización o exclusiones de una compañía específica sin que tú le hayas entregado el PDF oficial primero. Si no está en el documento que le diste, compruébalo."
+              }
+            },
+            {
+              "id": "t2-s2",
+              "title": "2.2 Otras 4 palabras útiles: OCR, Nube, Automatización y Agente de IA",
+              "content": [
+                "5) OCR (Reconocimiento Óptico de Caracteres): es la capacidad de leer texto dentro de una foto o un PDF escaneado (por ejemplo, una foto de un parte amistoso o un recibo en papel) y convertirlo en texto editable.",
+                "6) Nube vs. Local: cuando usas ChatGPT o Gemini desde el navegador, tus mensajes viajan por internet a servidores externos ('la nube'). 'Local' significa programas que funcionan solo dentro de tu ordenador. Entender esta diferencia es clave para el Tema 4 sobre privacidad.",
+                "7) Automatización: conectar dos o más programas para que una tarea repetitiva ocurra sola (por ejemplo, cuando llega un formulario web de presupuesto, se guarda automáticamente en tu hoja de cálculo y te avisa por email).",
+                "8) Agente de IA: un paso más allá de un chat normal. En lugar de solo contestar texto, un agente puede seguir varios pasos con herramientas (leer un correo, consultar tu archivo de preguntas frecuentes y preparar un borrador de respuesta listo para tu aprobación)."
+              ],
+              "callout": {
+                "type": "notebooklm_insight",
+                "title": "No hace falta memorizar definiciones académicas",
+                "content": "Con entender qué es un prompt, qué es una alucinación y cuándo abrir un chat nuevo ya tienes el 80% de la base práctica que necesita cualquier empleado de oficina."
+              }
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Prompt",
+              "definition": "La instrucción, pregunta o encargo que le escribes a la IA para que haga una tarea."
+            },
+            {
+              "term": "Alucinación",
+              "definition": "Error en el que la IA inventa datos, citas legales o coberturas presentándolos con un tono seguro y convincente."
+            },
+            {
+              "term": "Ventana de contexto",
+              "definition": "Cantidad de conversación y documentos que la IA puede recordar a la vez dentro de un mismo chat."
+            },
+            {
+              "term": "OCR",
+              "definition": "Tecnología que permite extraer texto editable a partir de fotografías o PDFs escaneados."
+            }
+          ],
+          "mindsets": [
+            "Abre un chat nuevo cada vez que cambies de asunto o de cliente para mantener la 'mesa limpia'.",
+            "Si la IA duda o no tiene el documento delante, pídele explícitamente: 'Si un dato no aparece en el texto, dime que no consta; no te lo inventes'.",
+            "Las palabras en inglés de la IA suelen esconder conceptos muy simples de oficina."
+          ]
+        },
+        {
+          "id": "tema-3",
+          "title": "Tema 3: El Arte de Pedirle Cosas a la IA (Prompting Práctico)",
+          "order": 3,
+          "description": "Aprende la fórmula sencilla de 4 piezas (R-C-T-F) para obtener borradores excelentes a la primera y cómo corregir a la IA como a un compañero.",
+          "estimatedMinutes": 25,
+          "difficulty": "Básico",
+          "legalReferences": [
+            "Fórmula R-C-T-F (Rol, Contexto, Tarea, Formato)",
+            "Iteración conversacional"
+          ],
+          "summaryPoints": [
+            "Si le das una orden vaga ('haz un correo de renovación'), recibirás un texto genérico y robótico.",
+            "Usa la fórmula R-C-T-F: Rol (quién actúa), Contexto (qué situación ocurre), Tarea (qué necesitas) y Formato (cómo quieres recibirlo).",
+            "La magia está en iterar: no pasa nada si la primera respuesta no es perfecta; corrígela con frases normales como 'hazlo más corto', 'menos formal' o 'añade un saludo cercano'.",
+            "Guarda tus 5 o 10 prompts que mejor te funcionen en un documento de Word o notas para reutilizarlos cada semana."
+          ],
+          "sections": [
+            {
+              "id": "t3-s1",
+              "title": "3.1 Por qué la mayoría de principiantes obtiene respuestas mediocres",
+              "content": [
+                "Imagina que le dices a un compañero nuevo: 'Escríbele al cliente del seguro'. Tu compañero te mirará perdido y te preguntará: ¿qué cliente? ¿por email o por WhatsApp? ¿es una buena noticia o una subida de precio? ¿qué tono usamos?",
+                "Con la IA ocurre exactamente lo mismo. Si escribes solo 'haz un email de seguro de coche', la IA rellena los huecos con frases estándar, frías y llenas de tópicos que no suenan a tu gestoría."
+              ]
+            },
+            {
+              "id": "t3-s2",
+              "title": "3.2 La fórmula R-C-T-F (4 piezas fáciles de recordar)",
+              "content": [
+                "Para pasar de resultados mediocres a textos listos para usar en 30 segundos, aplica esta receta de 4 ingredientes:",
+                "• R — Rol: dile qué papel tiene ('Actúa como un asesor de seguros cercano y claro de una gestoría de confianza').",
+                "• C — Contexto: explica la situación SIN datos personales ('Un cliente fiel lleva 5 años con nosotros en seguro de hogar. Su prima sube 38 € este año por actualización de capitales e IPC. Queremos avisarle antes de que le carguen el recibo').",
+                "• T — Tarea: di exactamente qué tiene que producir ('Redacta un mensaje explicando el motivo con transparencia y ofreciéndole revisar opciones juntos').",
+                "• F — Formato y tono: especifica extensión y canal ('En formato mensaje de WhatsApp, máximo 6 líneas, tono amable y sin tecnicismos aseguradores')."
+              ],
+              "callout": {
+                "type": "exam_faq",
+                "title": "Ejemplo real: Prompt malo vs. Prompt R-C-T-F",
+                "content": "Prompt flojo: 'Escribe un WhatsApp sobre renovación de hogar'. | Prompt R-C-T-F: 'Actúa como gestor de seguros cercano. A un cliente habitual le vence el seguro de hogar en 30 días y sube 38 € por ajuste de IPC. Redacta un WhatsApp de máximo 5 líneas avisándole con cariño, sin jerga técnica, y proponiéndole una llamada rápida si quiere que comparemos alternativas'."
+              }
+            },
+            {
+              "id": "t3-s3",
+              "title": "3.3 Iterar: la conversación es tu mejor herramienta",
+              "content": [
+                "No tienes que conseguir el resultado perfecto en el primer mensaje. Una vez que la IA te dé un borrador, háblale como a un compañero:",
+                "• 'Está muy bien, pero acórtalo a la mitad.'",
+                "• 'Quita la palabra póliza y pon seguro, que suena más cercano.'",
+                "• 'Dame 3 versiones: una muy breve para WhatsApp, una formal para email y un guion de 30 segundos para llamarle por teléfono.'",
+                "• 'Hazme 3 preguntas antes de redactar para que el resultado quede perfecto.'"
+              ],
+              "callout": {
+                "type": "key_point",
+                "title": "El truco de oro para principiantes",
+                "content": "Si no sabes qué contexto darle, termina tu mensaje con esta frase mágica: 'Antes de responder, hazme las 3 o 4 preguntas que necesites para darme una respuesta excelente'."
+              }
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Fórmula R-C-T-F",
+              "definition": "Método práctico para escribir buenas instrucciones a la IA combinando Rol, Contexto, Tarea y Formato."
+            },
+            {
+              "term": "Iterar",
+              "definition": "Ir mejorando la respuesta de la IA mediante mensajes sucesivos de ajuste ('más corto', 'más cercano', 'en tabla')."
+            },
+            {
+              "term": "Biblioteca de Prompts",
+              "definition": "Documento propio de la gestoría donde guardas tus mejores instrucciones ya probadas para copiar y pegar cada semana."
+            }
+          ],
+          "mindsets": [
+            "Piensa en la IA como una conversación de 2 o 3 turnos, no como un examen de un solo intento.",
+            "Indica siempre el canal (WhatsApp, email, carta formal) y la extensión deseada.",
+            "Pide 'sin tecnicismos' o 'explicado para alguien que no sabe de seguros' siempre que el texto vaya dirigido a un cliente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod-2",
+      "title": "Módulo 2: Seguridad, Privacidad y Herramientas Sin Agobios",
+      "description": "Antes de usar la IA con casos reales de tu oficina, aprende a proteger los datos de tus clientes (RGPD) y a elegir únicamente las herramientas que de verdad te aportan valor.",
+      "topics": [
+        {
+          "id": "tema-4",
+          "title": "Tema 4: Privacidad, RGPD y Datos de Clientes: Qué Puedes y Qué NUNCA Debes Subir",
+          "order": 4,
+          "description": "El tema más importante para una gestoría de seguros: protege el secreto profesional y cumple el RGPD con la regla de anonimización en 30 segundos.",
+          "estimatedMinutes": 25,
+          "difficulty": "Básico",
+          "legalReferences": [
+            "RGPD (Reglamento General de Protección de Datos)",
+            "LOPDGDD (España) y Datos de Salud (Categoría Especial)",
+            "Reglamento Europeo de IA (AI Act) — Supervisión Humana"
+          ],
+          "summaryPoints": [
+            "En una gestoría manejas datos muy sensibles: DNI, IBAN, direcciones, matrículas e incluso informes médicos en seguros de salud, vida o accidentes.",
+            "NUNCA pegues datos personales identificables de clientes en cuentas gratuitas o personales de IA pública.",
+            "Aplica siempre la regla de anonimización en 30 segundos: cambia nombres por 'Cliente A', borra NIF, teléfonos, matrículas, direcciones exactas y cuentas bancarias.",
+            "Si tu gestoría usa cuentas profesionales/empresariales con privacidad activada (sin entrenamiento de modelos), el nivel de seguridad aumenta mucho, pero la prudencia sigue siendo obligatoria."
+          ],
+          "sections": [
+            {
+              "id": "t4-s1",
+              "title": "4.1 Por qué en seguros hay que ser doblemente cuidadoso",
+              "content": [
+                "Una gestoría de seguros no maneja solo nombres y correos: trata pólizas con direcciones de viviendas, matrículas de vehículos, cuentas bancarias (IBAN), fechas de nacimiento y, en ramos como salud, vida o accidentes, datos médicos que la ley clasifica como especialmente protegidos.",
+                "Muchos servicios gratuitos de IA incluyen por defecto en sus condiciones que las conversaciones pueden ser revisadas o usadas para mejorar futuros modelos. Subir el PDF de la póliza real de 'Juan Pérez con DNI 12345678A' a un chat gratuito equivale a dejar un expediente confidencial en una mesa pública."
+              ],
+              "callout": {
+                "type": "trap_warning",
+                "title": "Prohibición absoluta en cuentas gratuitas",
+                "content": "Nunca subas ni pegues en chats gratuitos: DNI/NIE/CIF, nombres y apellidos completos de clientes, números de cuenta IBAN, informes médicos, partes con matrículas reales ni contraseñas o claves de portales de aseguradoras."
+              }
+            },
+            {
+              "id": "t4-s2",
+              "title": "4.2 La regla de anonimización en 30 segundos",
+              "content": [
+                "La buena noticia es que para el 90% de las tareas (redactar un correo, ordenar un siniestro, explicar una cláusula o comparar coberturas), la IA NO necesita saber cómo se llama tu cliente ni cuál es su DNI.",
+                "Antes de copiar un texto en la IA, haz este cambio rápido:",
+                "• 'María López García (DNI 30456789X)' -> 'Cliente A'",
+                "• 'Calle Mayor 14, 3ºB, Córdoba' -> '[Dirección asegurada]'",
+                "• 'Matrícula 4567 KLM' -> '[Vehículo asegurado]'",
+                "• 'Póliza nº 009845612' -> '[Nº de póliza]'",
+                "Cuando la IA te devuelva el borrador perfecto, lo pegas en tu correo o WhatsApp y ahí rellenas el nombre real del cliente. Tardas 30 segundos y trabajas con 100% de tranquilidad."
+              ],
+              "callout": {
+                "type": "key_point",
+                "title": "Qué SÍ puedes subir sin problema",
+                "content": "Documentos genéricos sin datos de personas: condicionados generales públicos de aseguradoras, folletos comerciales, plantillas vacías, preguntas frecuentes de tu gestoría o textos ya anonimizados."
+              }
+            },
+            {
+              "id": "t4-s3",
+              "title": "4.3 Configuración básica de privacidad y supervisión humana",
+              "content": [
+                "Revisa en los ajustes de tu herramienta de IA (por ejemplo en ChatGPT -> Configuración -> Controles de datos) y desactiva la opción 'Mejorar el modelo para todos'. En entornos de empresa (ChatGPT Team/Enterprise, Microsoft 365 Copilot, Google Workspace con Gemini), los contratos garantizan que tus datos no se usan para entrenar la IA.",
+                "Además, recuerda el principio del Reglamento Europeo de IA y de la mediación profesional: la IA asiste, pero el humano decide y responde. Nunca automatices una denegación de cobertura o una recomendación de seguro sin revisión profesional."
+              ]
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Anonimizar",
+              "definition": "Eliminar o sustituir cualquier dato que permita identificar a una persona real (nombre, DNI, teléfono, matrícula, IBAN) antes de usar un texto en la IA."
+            },
+            {
+              "term": "RGPD",
+              "definition": "Reglamento General de Protección de Datos: ley europea que obliga a las empresas y gestorías a proteger la información personal de sus clientes."
+            },
+            {
+              "term": "Datos de categoría especial",
+              "definition": "Datos de máxima protección legal, como informes médicos, diagnósticos o bajas laborales, muy frecuentes en seguros de salud, vida y accidentes."
+            }
+          ],
+          "mindsets": [
+            "Ante la duda, anonimiza: si un dato identifica a una persona, bórralo antes de pegarlo en el chat.",
+            "Desactiva siempre la opción de 'usar mis chats para entrenar el modelo' en los ajustes de tu cuenta.",
+            "La IA es tu borrador; tu criterio humano y tu firma son la garantía para el cliente."
+          ]
+        },
+        {
+          "id": "tema-5",
+          "title": "Tema 5: Cómo Elegir tus Primeras Herramientas sin Volverte Loco",
+          "order": 5,
+          "description": "Mapa claro y sencillo de las herramientas más útiles para una gestoría: empieza con una sola y evita el síndrome de la sobrecarga tecnológica.",
+          "estimatedMinutes": 20,
+          "difficulty": "Básico",
+          "legalReferences": [
+            "Criterio de adopción gradual en PYMES",
+            "Herramientas generalistas vs. lectura de documentos"
+          ],
+          "summaryPoints": [
+            "Cada semana salen decenas de aplicaciones nuevas de IA: NO necesitas conocerlas ni pagarlas todas.",
+            "Para empezar en una gestoría solo necesitas 1 asistente generalista (ChatGPT, Claude o Gemini) y, opcionalmente, 1 herramienta para leer documentos largos (NotebookLM).",
+            "Si ya usas Gmail/Google Workspace o Outlook/Microsoft 365, sus asistentes integrados te permiten resumir hilos de correo sin cambiar de pantalla.",
+            "Regla de oro: domina UNA herramienta durante 15 días en un problema concreto antes de probar otra."
+          ],
+          "sections": [
+            {
+              "id": "t5-s1",
+              "title": "5.1 El mapa en 3 categorías (sin ruido ni modas)",
+              "content": [
+                "Para no marearte con cientos de nombres en inglés, agrupa todas las herramientas de IA de oficina en solo 3 cajones:",
+                "1) Tu Asistente General de Escritorio (ChatGPT, Claude o Gemini): sirve para redactar correos y WhatsApps, preparar guiones de llamada, hacer tablas comparativas, pedir fórmulas de Excel y ordenar notas. Con elegir UNO te sobra para empezar.",
+                "2) Tu Lector de Documentos Largos (NotebookLM de Google): es una joya gratuita para gestorías. Le subes condicionados generales genéricos, guías de productos o manuales internos y SOLO responde basándose en esos documentos, citando exactamente de qué página sacó cada dato (reduciendo drásticamente las alucinaciones).",
+                "3) Tu Asistente dentro del Correo y Documentos (Gemini en Gmail/Docs o Copilot en Outlook/Word/Excel): útil cuando la oficina ya trabaja con Google Workspace o Microsoft 365 y quiere resumir cadenas largas de emails de un siniestro."
+              ],
+              "callout": {
+                "type": "notebooklm_insight",
+                "title": "¿Por qué NotebookLM enamora a las gestorías?",
+                "content": "Porque puedes crear un 'cuaderno' con los condicionados generales (sin datos personales) de tus compañías habituales de hogar o auto y preguntarle: '¿Qué dice este condicionado sobre daños estéticos o robo fuera de la vivienda?'. Te señala el fragmento exacto."
+              }
+            },
+            {
+              "id": "t5-s2",
+              "title": "5.2 ¿Versión gratuita o de pago?",
+              "content": [
+                "Empieza SIEMPRE probando la versión gratuita durante 2 o 3 semanas con textos anonimizados. Así compruebas qué tareas te ahorran tiempo real sin gastar un euro.",
+                "¿Cuándo merece la pena pasar a una licencia de pago (alrededor de 20 €/mes por usuario)? Cuando la usas todos los días, necesitas subir archivos más grandes, quieres crear asistentes personalizados con el tono de tu gestoría o necesitas las garantías de privacidad empresarial (sin entrenamiento de modelos)."
+              ],
+              "callout": {
+                "type": "key_point",
+                "title": "Regla del 1 x 1 para no abandonar",
+                "content": "Elige 1 sola herramienta (por ejemplo, ChatGPT o Gemini) y 1 sola tarea repetitiva de tu mesa (por ejemplo, redactar respuestas de renovaciones). Cuando te salga natural, añade la segunda tarea."
+              }
+            }
+          ],
+          "glossary": [
+            {
+              "term": "NotebookLM",
+              "definition": "Herramienta gratuita de Google que te permite subir tus propios PDFs (manuales, condicionados genéricos) y hacerles preguntas recibiendo respuestas basadas únicamente en esos archivos."
+            },
+            {
+              "term": "Asistente generalista",
+              "definition": "Herramienta polivalente como ChatGPT, Claude o Gemini que sirve para redactar, resumir, comparar y resolver dudas de oficina."
+            },
+            {
+              "term": "Sobreinformación tecnológica (FOMO)",
+              "definition": "Sensación de agobio por creer que hay que aprender 20 herramientas de IA a la vez. Se combate eligiendo solo 1 o 2 herramientas útiles."
+            }
+          ],
+          "mindsets": [
+            "Una herramienta bien usada vale diez veces más que diez herramientas abiertas sin usar.",
+            "Usa NotebookLM cuando necesites fiabilidad estricta sobre documentos largos (condicionados y manuales).",
+            "No pagues licencias hasta que hayas comprobado con tu propio trabajo qué necesitas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mod-3",
+      "title": "Módulo 3: IA Aplicada al Día a Día de tu Gestoría de Seguros",
+      "description": "Casos reales paso a paso para ahorrar horas cada semana en atención al cliente, lectura de pólizas, tramitación de siniestros, Excel y primeros pasos hacia la automatización.",
+      "topics": [
+        {
+          "id": "tema-6",
+          "title": "Tema 6: Atención al Cliente por Email, Teléfono y WhatsApp",
+          "order": 6,
+          "description": "Responde más rápido, con mayor claridad y mejor tono en las situaciones diarias más delicadas: subidas de prima, dudas de coberturas y clientes enfadados.",
+          "estimatedMinutes": 25,
+          "difficulty": "Básico",
+          "legalReferences": [
+            "Comunicación clara en mediación de seguros",
+            "Adaptación de tono por canal"
+          ],
+          "summaryPoints": [
+            "Gran parte del día en una gestoría se va en redactar correos y mensajes de WhatsApp repitiendo explicaciones parecidas.",
+            "La IA te ayuda a bajar la tensión cuando un cliente escribe enfadado, proponiendo respuestas empáticas, serenas y orientadas a soluciones.",
+            "Puedes pedirle que traduzca cualquier término técnico del seguro ('infraseguro', 'franquicia', 'carencia') a un ejemplo sencillo de dos líneas.",
+            "Adapta siempre el mismo mensaje al canal: breve y directo en WhatsApp, estructurado en email y en 3 puntos clave si vas a llamar por teléfono."
+          ],
+          "sections": [
+            {
+              "id": "t6-s1",
+              "title": "6.1 Cómo responder a un cliente molesto sin perder 20 minutos pensando palabras",
+              "content": [
+                "Todos conocemos ese momento: llega un correo o un audio de WhatsApp de un cliente enfadado porque le ha subido el seguro o porque la compañía tarda en enviar un perito. Si contestas en caliente puedes sonar seco; si te bloqueas, pierdes media hora dando vueltas a tres párrafos.",
+                "Con la IA, pegas el resumen anonimizado de lo que ocurre y le dices: 'Un cliente está molesto porque su seguro de auto ha subido 60 € y dice que no ha dado partes. Redacta un correo empático que valide su molestia, explique brevemente la subida general de costes de talleres e IPC, y le ofrezca revisarlo juntos esta semana para buscar la mejor opción. Tono cercano y profesional, máximo 120 palabras'."
+              ],
+              "callout": {
+                "type": "exam_faq",
+                "title": "Plantilla lista para traducir jerga aseguradora",
+                "content": "Prueba este prompt: 'Explícale a un cliente que no sabe nada de seguros qué significa el infraseguro en su póliza de hogar usando un ejemplo cotidiano de 3 líneas y sin palabras difíciles. Tono cercano para WhatsApp'."
+              }
+            },
+            {
+              "id": "t6-s2",
+              "title": "6.2 Un mismo asunto, 3 canales distintos",
+              "content": [
+                "Una de las mayores ventajas de la IA es transformar el formato al instante. Puedes pedirle: 'Con esta explicación, prepárame: 1) un mensaje de WhatsApp de 4 líneas; 2) un email un poco más formal para enviar adjunto el presupuesto; y 3) 3 frases clave para tener delante cuando le llame por teléfono'.",
+                "También puedes crear tu propio 'banco de respuestas frecuentes' de la gestoría (cómo dar un parte, qué documentación hace falta para asegurar un coche nuevo, cómo cambiar el número de cuenta) para que todo el equipo responda con la misma calidad."
+              ],
+              "callout": {
+                "type": "key_point",
+                "title": "El toque humano final (insustituible)",
+                "content": "Antes de pulsar Enviar, lee siempre el texto en voz alta en tu cabeza y cámbiale una o dos expresiones por tu forma natural de hablar ('Un abrazo', 'Cualquier cosa me llamas'). Así nunca sonará a robot."
+              }
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Tono de marca",
+              "definition": "La forma habitual en la que se comunica tu gestoría (cercana, formal, tutear o tratar de usted). Puedes indicárselo a la IA para que lo respete siempre."
+            },
+            {
+              "term": "Guion de llamada",
+              "definition": "Esquema breve de 3 o 4 puntos clave que la IA te prepara para conducir una llamada delicada con seguridad y sin olvidar ningún dato."
+            }
+          ],
+          "mindsets": [
+            "Usa la IA para redactar el 80% del borrador en 15 segundos y dedica tus otros 30 segundos a darle tu toque humano.",
+            "Nunca envíes un correo con palabras raras que tú jamás dirías en persona ('estimado cliente, le participo...'): pídele 'español natural de España'.",
+            "Tener plantillas de WhatsApp bien redactadas ahorra horas cada semana en épocas de renovaciones."
+          ]
+        },
+        {
+          "id": "tema-7",
+          "title": "Tema 7: Lectura Rápida de Pólizas, Condicionados y Comparativas",
+          "order": 7,
+          "description": "Resume condicionados largos, localiza exclusiones clave y prepara tablas comparativas claras para ayudar a tus clientes a decidir con confianza.",
+          "estimatedMinutes": 25,
+          "difficulty": "Intermedio",
+          "legalReferences": [
+            "Lectura asistida de condicionados generales",
+            "Verificación obligatoria de capitales y franquicias"
+          ],
+          "summaryPoints": [
+            "Los condicionados generales de las compañías suelen tener entre 40 y 120 páginas en letra pequeña; la IA puede resumirlos y localizar cláusulas concretas en segundos.",
+            "Para leer condicionados largos, NotebookLM es especialmente fiable porque responde únicamente sobre el PDF que le subes y te indica el apartado exacto.",
+            "Puedes crear tablas comparativas visuales entre 2 o 3 ofertas destacando diferencias reales (franquicias, capitales, asistencia, exclusiones), no solo el precio.",
+            "Regla innegociable: comprueba SIEMPRE en el documento original cada cifra, límite y exclusión antes de enviar una comparativa al cliente."
+          ],
+          "sections": [
+            {
+              "id": "t7-s1",
+              "title": "7.1 Cómo sacarle el jugo a un condicionado de 80 páginas en 2 minutos",
+              "content": [
+                "Recuerda: un condicionado general es un documento público de la aseguradora SIN datos personales del cliente, así que puedes subirlo con total tranquilidad.",
+                "En lugar de leerlo entero buscando un detalle, súbelo a NotebookLM o a tu asistente y hazle preguntas directas:",
+                "• 'Hazme una tabla con los límites económicos de daños por agua, robo fuera de la vivienda y daños estéticos.'",
+                "• '¿Qué exclusiones importantes menciona este condicionado respecto a tuberías vistas o desgaste por mantenimiento?'",
+                "• 'Indícame en qué página o cláusula exacta aparece la definición de robo frente a hurto.'"
+              ],
+              "callout": {
+                "type": "key_point",
+                "title": "Pide siempre la cita de página o cláusula",
+                "content": "Añade esta frase a tu instrucción: 'Indica siempre el apartado o número de página del documento donde aparece cada dato'. Así tardas 5 segundos en verificarlo en el PDF real."
+              }
+            },
+            {
+              "id": "t7-s2",
+              "title": "7.2 Preparar comparativas de presupuestos que el cliente sí entiende",
+              "content": [
+                "Muchos clientes solo miran el precio final porque los presupuestos de distintas aseguradoras llaman a las mismas coberturas con nombres diferentes. La IA te ayuda a unificar esa información en una tabla limpia.",
+                "Pégale los datos clave de 2 o 3 propuestas (Aseguradora A, Aseguradora B, Aseguradora C — sin datos del cliente) y pídele: 'Crea una tabla comparativa clara para un cliente particular comparando precio anual, franquicia, asistencia en viaje, lunas y cobertura de vehículo de sustitución. Añade debajo un resumen de 3 líneas explicando cuándo conviene cada opción'."
+              ],
+              "callout": {
+                "type": "trap_warning",
+                "title": "Cuidado con los números y condiciones particulares",
+                "content": "La IA puede confundir un límite del condicionado general con un capital específico de las condiciones particulares. Verifica SIEMPRE cada número antes de entregar la comparativa al cliente."
+              }
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Condicionado General",
+              "definition": "Documento estándar de una aseguradora con las reglas y exclusiones comunes de un producto (no contiene datos personales de un cliente)."
+            },
+            {
+              "term": "Tabla comparativa",
+              "definition": "Resumen visual en filas y columnas que permite al cliente comparar coberturas, franquicias y precios de un vistazo."
+            }
+          ],
+          "mindsets": [
+            "Usa la IA como un subrayador inteligente que te lleva directo a la página que necesitas revisar.",
+            "Una buena comparativa en lenguaje sencillo te diferencia de los comparadores online fríos y justifica el valor de tu gestoría.",
+            "Nunca confíes a ciegas en un importe resumido por IA: comprueba siempre la cifra en el original."
+          ]
+        },
+        {
+          "id": "tema-8",
+          "title": "Tema 8: Apoyo en la Gestión de Siniestros y Reclamaciones",
+          "order": 8,
+          "description": "Convierte relatos caóticos en expedientes ordenados, genera checklists de documentación para clientes y redacta escritos de seguimiento ante compañías.",
+          "estimatedMinutes": 25,
+          "difficulty": "Intermedio",
+          "legalReferences": [
+            "Estructuración de expedientes de siniestro",
+            "Seguimiento y reclamación amistosa ante aseguradoras"
+          ],
+          "summaryPoints": [
+            "Cuando ocurre un siniestro, el cliente suele estar nervioso y manda mensajes largos, desordenados o incompletos.",
+            "La IA te ayuda a ordenar los hechos en una cronología clara (qué pasó, cuándo, daños visibles, posibles terceros afectados) lista para abrir el parte.",
+            "Puedes generar en segundos una lista de verificación personalizada (fotos, facturas, presupuesto de reparación, atestado) para que el cliente te envíe todo a la primera.",
+            "También es una gran aliada para redactar correos de seguimiento o reclamación firmes pero educados cuando una tramitación se queda atascada."
+          ],
+          "sections": [
+            {
+              "id": "t8-s1",
+              "title": "8.1 Del caos de un cliente nervioso a un parte ordenado en 1 minuto",
+              "content": [
+                "Un cliente te reenvía cinco mensajes de WhatsApp contando entre quejas que ayer por la noche oyó gotear el techo del baño, que llamó al vecino de arriba, que no contesta y que se ha estropeado el mueble del lavabo.",
+                "Anonimizas los nombres y pegas el texto en la IA con esta instrucción: 'Extrae de este relato: 1) un resumen objetivo de 5 líneas con los hechos en orden cronológico para abrir el parte en la compañía; 2) los datos que todavía faltan por preguntarle al cliente; y 3) un mensaje amable de WhatsApp pidiéndole esos datos y las fotos necesarias'."
+              ]
+            },
+            {
+              "id": "t8-s2",
+              "title": "8.2 Checklists de documentación y cartas de seguimiento a compañías",
+              "content": [
+                "Olvidar pedir un documento al cliente retrasa el siniestro días o semanas. Con la IA puedes preparar checklists sencillos según el tipo de siniestro (daños por agua, robo, golpe de aparcamiento, rotura de cristal, comercio) para enviar al instante.",
+                "Y cuando un expediente lleva dos semanas sin respuesta de la aseguradora, pídele: 'Redacta un correo profesional, educado pero firme para el departamento de siniestros solicitando actualización urgente del expediente [Ref], recordando que toda la documentación se envió hace 14 días y pidiendo fecha estimada de visita del perito o resolución'."
+              ],
+              "callout": {
+                "type": "exam_faq",
+                "title": "Caso real: ahorro de tiempo en siniestros repetitivos",
+                "content": "Si preparas con IA una guía de 5 checklists (agua, robo, auto, lunas, RC a terceros) y la guardas en la carpeta compartida de la oficina, cualquier compañero nuevo sabrá exactamente qué pedir al cliente desde el primer día."
+              }
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Cronología de hechos",
+              "definition": "Resumen objetivo y ordenado por fechas de lo ocurrido en un siniestro, ideal para abrir el expediente sin ruido emocional."
+            },
+            {
+              "term": "Checklist documental",
+              "definition": "Lista de verificación con los documentos y pruebas (fotos, facturas, partes) que el cliente debe aportar para agilizar su siniestro."
+            }
+          ],
+          "mindsets": [
+            "En un siniestro el cliente busca tranquilidad y claridad: la IA te ahorra trabajo administrativo para que puedas darle mejor trato humano.",
+            "Anonimiza siempre nombres, matrículas, pólizas e informes médicos antes de ordenar un siniestro con IA.",
+            "Revisa siempre la carta de reclamación antes de enviarla a la compañía para asegurar que fechas y referencias son exactas."
+          ]
+        },
+        {
+          "id": "tema-9",
+          "title": "Tema 9: Organización de Oficina, Excel y Gestión Documental",
+          "order": 9,
+          "description": "Pide fórmulas de Excel en español normal, organiza renovaciones con antelación, resume reuniones de equipo y crea protocolos internos sin esfuerzo.",
+          "estimatedMinutes": 20,
+          "difficulty": "Básico",
+          "legalReferences": [
+            "Productividad ofimática asistida por IA",
+            "Gestión proactiva de cartera y renovaciones"
+          ],
+          "summaryPoints": [
+            "No necesitas saber fórmulas de Excel: descríbele a la IA qué columnas tienes y qué quieres conseguir, y te dará la fórmula exacta para copiar y pegar.",
+            "Puedes diseñar un calendario claro de avisos de renovación (a 60 días y a 30 días) junto con sus plantillas de correo y llamada.",
+            "La IA convierte notas rápidas de una reunión de oficina en un acta ordenada con responsables y fechas.",
+            "También te ayuda a documentar procedimientos internos ('cómo dar de alta una póliza nueva', 'cómo revisar recibos devueltos') para que el conocimiento no dependa solo de la memoria."
+          ],
+          "sections": [
+            {
+              "id": "t9-s1",
+              "title": "9.1 Usar Excel como un experto sin saber fórmulas",
+              "content": [
+                "Muchos profesionales de gestoría trabajan todos los días con listados de cartera en Excel (vencimientos, recibos pendientes, comisiones, altas y bajas), pero pierden horas buscando a mano o peleándose con fórmulas que dan error.",
+                "Con la IA solo tienes que explicar tu hoja en español normal (sin subir los datos reales de los clientes): 'Tengo un Excel en español. En la columna C está la fecha de vencimiento de cada póliza y en la columna D el estado (Activa / Pendiente / Baja). Dame la fórmula exacta para que la columna E ponga AVISAR si faltan menos de 35 días para el vencimiento y está Activa. Explícame dónde pegarla paso a paso'."
+              ],
+              "callout": {
+                "type": "key_point",
+                "title": "Dile siempre si tu Excel está en español",
+                "content": "Un truco muy práctico: indica siempre 'mi Excel está en español y usa punto y coma (;)'. Así las fórmulas te funcionarán a la primera sin errores de idioma (=SI en lugar de =IF)."
+              }
+            },
+            {
+              "id": "t9-s2",
+              "title": "9.2 Protocolos internos y actas de reunión en 2 minutos",
+              "content": [
+                "¿Cuántas veces cambia un procedimiento en la oficina o se acuerdan tareas en una reunión de lunes y luego se olvidan? Pega tus apuntes desordenados (sin datos privados) y pide: 'Convierte estas notas en un acta limpia con 3 apartados: Acuerdos tomados, Tareas pendientes con responsable y Próximos pasos'.",
+                "Del mismo modo, puedes crear manuales breves de bienvenida para nuevos administrativos o guías rápidas de gestión de recibos devueltos que ahorran decenas de preguntas repetidas."
+              ]
+            }
+          ],
+          "glossary": [
+            {
+              "term": "Formato condicional (Excel)",
+              "definition": "Regla de Excel que cambia automáticamente el color de una celda (por ejemplo, rojo si una póliza vence en menos de 30 días)."
+            },
+            {
+              "term": "Protocolo interno",
+              "definition": "Guía paso a paso escrita por la gestoría para realizar una tarea habitual siempre con el mismo orden y calidad."
+            }
+          ],
+          "mindsets": [
+            "Nunca subas tu Excel completo de cartera a una IA pública: describe solo los nombres de las columnas y pide la fórmula.",
+            "Si una fórmula de Excel te da error, copia el mensaje de error en el chat y dile 'me salió este error, corrígemela'.",
+            "Documentar procesos con IA hace que la oficina dependa menos de la memoria y reduzca fallos en picos de trabajo."
+          ]
+        },
+        {
+          "id": "tema-10",
+          "title": "Tema 10: Primeros Pasos hacia la Automatización y tu Plan de 30 Días",
+          "order": 10,
+          "description": "Descubre la diferencia entre usar IA manualmente y automatizar procesos, identifica las 6 áreas con más retorno en una gestoría y llévate tu plan realista de 4 semanas.",
+          "estimatedMinutes": 20,
+          "difficulty": "Intermedio",
+          "legalReferences": [
+            "Hoja de ruta de adopción de IA en PYMES",
+            "Las 6 áreas prioritarias en gestorías de seguros"
+          ],
+          "summaryPoints": [
+            "Usar IA manualmente (chatear y copiar/pegar) es el primer escalón; automatizar consiste en conectar tus herramientas para que tareas repetitivas ocurran solas con tu supervisión.",
+            "Las 6 áreas donde una gestoría de seguros ahorra más tiempo son: renovaciones y pólizas, siniestros, atención al cliente, gestión documental, captación y análisis de cartera.",
+            "No intentes automatizarlo todo el primer mes: primero aprende a usar bien la IA a mano en tu mesa y detecta qué tareas te roban más horas cada semana.",
+            "Un plan sencillo de 30 días (15 minutos al día) basta para notar un cambio enorme en tu agilidad y tranquilidad diaria."
+          ],
+          "sections": [
+            {
+              "id": "t10-s1",
+              "title": "10.1 De 'usar un chat' a 'automatizar procesos': la diferencia clara",
+              "content": [
+                "Nivel 1 — IA Asistida (donde empezamos todos): tú abres tu chat, le pides ayuda para redactar un correo, resumir un condicionado o crear una fórmula de Excel, revisas y copias el resultado. No requiere ninguna instalación técnica.",
+                "Nivel 2 — Automatización Guiada (cuando ya dominas el Nivel 1): conectas tus herramientas habituales (correo, WhatsApp, formularios web, Excel o CRM) con ayuda de un consultor o plataforma sin código para que, por ejemplo, las solicitudes de presupuesto se clasifiquen solas, se envíen recordatorios de renovación automáticamente o un asistente responda preguntas frecuentes 24/7.",
+                "Comprender la diferencia te permite avanzar sin agobios: primero te vuelves ágil en el Nivel 1 y, al detectar tus cuellos de botella reales, decides qué merece la pena automatizar en el Nivel 2."
+              ]
+            },
+            {
+              "id": "t10-s2",
+              "title": "10.2 Las 6 áreas donde la IA ahorra más horas en una gestoría de seguros",
+              "content": [
+                "1) Renovaciones y pólizas: avisos proactivos a 60/30 días, resúmenes claros de coberturas y comparativas rápidas.",
+                "2) Gestión de siniestros: estructurar relatos, enviar checklists documentales y hacer seguimiento a compañías.",
+                "3) Atención al cliente: respuestas rápidas por email/WhatsApp, traducción de jerga aseguradora y preguntas frecuentes.",
+                "4) Gestión documental: resumir condicionados, clasificar archivos y crear protocolos internos de oficina.",
+                "5) Captación y fidelización: textos para campañas estacionales (campaña de hogar, vuelta al cole, salud, comercio) y mensajes de reactivación de antiguos clientes.",
+                "6) Análisis de cartera: fórmulas y resúmenes para detectar qué pólizas vencen pronto, qué ramos crecen más o qué clientes tienen solo un seguro contratado."
+              ],
+              "callout": {
+                "type": "notebooklm_insight",
+                "title": "Tu Plan de 30 Días (15 minutos al día)",
+                "content": "Semana 1: Usa la IA solo para 2 correos o WhatsApps al día con la fórmula R-C-T-F (siempre anonimizando). | Semana 2: Guarda tus 5 mejores prompts en un documento compartido y prueba NotebookLM con un condicionado general. | Semana 3: Úsala en una comparativa de presupuestos y un checklist de siniestro. | Semana 4: Mide cuántas horas ahorraste y anota qué 2 tareas repetitivas te gustaría automatizar en el futuro."
+              }
+            }
+          ],
+          "glossary": [
+            {
+              "term": "IA Asistida (Nivel 1)",
+              "definition": "Uso diario directo de herramientas como ChatGPT, Gemini o NotebookLM para redactar, resumir y organizar tareas manualmente."
+            },
+            {
+              "term": "Automatización (Nivel 2)",
+              "definition": "Flujos conectados entre programas (email, Excel, CRM, WhatsApp) que ejecutan pasos repetitivos de forma automática bajo supervisión."
+            },
+            {
+              "term": "Cuello de botella",
+              "definition": "Tarea repetitiva que consume muchas horas de la gestoría y retrasa el resto del trabajo (por ejemplo, revisar renovaciones una a una o pedir siempre los mismos documentos en siniestros)."
+            }
+          ],
+          "mindsets": [
+            "No automatices un proceso desordenado: primero ordénalo y pruébalo a mano con IA.",
+            "15 minutos diarios practicando en casos reales valen más que 5 horas viendo vídeos sin tocar el teclado.",
+            "La IA no viene a quitar el trato cercano de tu gestoría, sino a devolverte tiempo para estar más cerca de tus clientes."
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ia-q-1",
+      "topicId": "tema-1",
+      "topicTitle": "Tema 1: ¿Qué es realmente la Inteligencia Artificial?",
+      "questionNumber": 1,
+      "question": "¿Cuál es la mejor metáfora para entender cómo usar una IA generativa (como ChatGPT, Claude o Gemini) en una gestoría de seguros?",
+      "options": [
+        { "id": "A", "text": "Un programa contable infalible que nunca se equivoca." },
+        { "id": "B", "text": "Un becario muy rápido y educado que redacta borradores, pero siempre necesita tu revisión profesional." },
+        { "id": "C", "text": "Un robot que sustituye la firma legal del mediador de seguros." },
+        { "id": "D", "text": "Un software de programación que solo pueden usar informáticos." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "La IA generativa destaca produciendo borradores y resúmenes a gran velocidad, pero no conoce tus expedientes concretos ni asume responsabilidad legal, por lo que siempre requiere revisión humana.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-2",
+      "topicId": "tema-1",
+      "topicTitle": "Tema 1: ¿Qué es realmente la Inteligencia Artificial?",
+      "questionNumber": 2,
+      "question": "¿En qué se diferencia principalmente buscar en Google de conversar con una IA generativa?",
+      "options": [
+        { "id": "A", "text": "Google es de pago y la IA siempre es gratuita." },
+        { "id": "B", "text": "Google te devuelve enlaces para que tú busques y leas; la IA redacta, resume y adapta el texto directamente a tu petición." },
+        { "id": "C", "text": "La IA solo sirve para buscar teléfonos de aseguradoras." },
+        { "id": "D", "text": "No existe ninguna diferencia práctica entre ambos." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Mientras Google funciona como un buscador de enlaces web, una IA conversacional crea un texto nuevo adaptado a tu canal, tono y situación concreta.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-3",
+      "topicId": "tema-1",
+      "topicTitle": "Tema 1: ¿Qué es realmente la Inteligencia Artificial?",
+      "questionNumber": 3,
+      "question": "¿Cuál de las siguientes tareas NO debe delegarse a la IA sin verificación profesional?",
+      "options": [
+        { "id": "A", "text": "Redactar un primer borrador de correo de bienvenida." },
+        { "id": "B", "text": "Confirmar de forma vinculante si un siniestro concreto está cubierto sin consultar la póliza particular del cliente." },
+        { "id": "C", "text": "Traducir la palabra 'franquicia' a un ejemplo sencillo." },
+        { "id": "D", "text": "Ordenar unas notas desordenadas de una reunión interna." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Confirmar coberturas reales depende de las condiciones particulares y generales vigentes del cliente; la IA nunca debe sustituir esa verificación profesional.",
+      "examFrequency": "Muy Alta",
+      "trapInsight": "Aunque la IA responda con mucha seguridad, nunca conoce el contrato real del cliente si no se ha verificado."
+    },
+    {
+      "id": "ia-q-4",
+      "topicId": "tema-2",
+      "topicTitle": "Tema 2: El Diccionario Básico que Todo Gestor Debe Conocer",
+      "questionNumber": 4,
+      "question": "En el mundo de la Inteligencia Artificial, ¿qué es una 'alucinación'?",
+      "options": [
+        { "id": "A", "text": "Un virus informático que bloquea el ordenador." },
+        { "id": "B", "text": "Cuando la IA se inventa un dato, cobertura o artículo legal presentándolo con mucha seguridad." },
+        { "id": "C", "text": "Cuando la pantalla se queda en blanco por falta de internet." },
+        { "id": "D", "text": "Una función avanzada para diseñar logotipos." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Una alucinación ocurre cuando la IA genera información falsa o inventada con apariencia totalmente creíble. Por eso hay que revisar siempre cifras, leyes y coberturas.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-5",
+      "topicId": "tema-2",
+      "topicTitle": "Tema 2: El Diccionario Básico que Todo Gestor Debe Conocer",
+      "questionNumber": 5,
+      "question": "¿Qué es un 'prompt'?",
+      "options": [
+        { "id": "A", "text": "Un código de programación en inglés obligatorio para usar ChatGPT." },
+        { "id": "B", "text": "La instrucción, pregunta o encargo que le escribes a la IA en lenguaje normal." },
+        { "id": "C", "text": "El nombre comercial de una aseguradora digital." },
+        { "id": "D", "text": "Un tipo de archivo PDF encriptado." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Un prompt es simplemente el mensaje que le escribes a la IA para pedirle una tarea. Cuanto más claro sea, mejor resultado obtendrás.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-6",
+      "topicId": "tema-2",
+      "topicTitle": "Tema 2: El Diccionario Básico que Todo Gestor Debe Conocer",
+      "questionNumber": 6,
+      "question": "¿Por qué es buena práctica abrir un chat nuevo cuando cambias de asunto (por ejemplo, pasas de un siniestro de hogar a una campaña de seguros de vida)?",
+      "options": [
+        { "id": "A", "text": "Porque cada chat solo permite escribir 3 mensajes." },
+        { "id": "B", "text": "Para mantener limpia la ventana de contexto y evitar que la IA mezcle información de temas distintos." },
+        { "id": "C", "text": "Porque si no abres un chat nuevo se borra tu cuenta." },
+        { "id": "D", "text": "Solo es necesario si usas el teléfono móvil." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "La ventana de contexto es la memoria temporal de cada conversación. Abrir un chat nuevo mantiene la 'mesa de trabajo limpia' y evita confusiones.",
+      "examFrequency": "Media"
+    },
+    {
+      "id": "ia-q-7",
+      "topicId": "tema-3",
+      "topicTitle": "Tema 3: El Arte de Pedirle Cosas a la IA (Prompting Práctico)",
+      "questionNumber": 7,
+      "question": "¿Qué significan las siglas de la fórmula práctica R-C-T-F para pedir tareas a la IA?",
+      "options": [
+        { "id": "A", "text": "Redacción, Cálculo, Tarifa y Firma." },
+        { "id": "B", "text": "Rol, Contexto, Tarea y Formato." },
+        { "id": "C", "text": "Registro, Cliente, Teléfono y Factura." },
+        { "id": "D", "text": "Riesgo, Cobertura, Tasa y Franquicia." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Indicar el Rol, el Contexto (sin datos personales), la Tarea concreta y el Formato deseado transforma respuestas genéricas en borradores listos para usar.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-8",
+      "topicId": "tema-3",
+      "topicTitle": "Tema 3: El Arte de Pedirle Cosas a la IA (Prompting Práctico)",
+      "questionNumber": 8,
+      "question": "Si la primera respuesta de la IA te parece demasiado larga y formal para un WhatsApp, ¿qué es lo más efectivo?",
+      "options": [
+        { "id": "A", "text": "Cerrar la herramienta porque no sirve para WhatsApp." },
+        { "id": "B", "text": "Iterar en el mismo chat diciéndole: 'Acórtalo a 4 líneas y pon un tono más cercano y natural'." },
+        { "id": "C", "text": "Escribir todo el texto de cero sin aprovechar el borrador." },
+        { "id": "D", "text": "Traducirlo al inglés y volverlo a traducir al español." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "La IA es conversacional: corregirla e iterar con indicaciones claras ('más corto', 'sin tecnicismos') es la forma más rápida de pulir un texto.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-9",
+      "topicId": "tema-3",
+      "topicTitle": "Tema 3: El Arte de Pedirle Cosas a la IA (Prompting Práctico)",
+      "questionNumber": 9,
+      "question": "¿Qué frase truco puedes añadir al final de un prompt cuando no estás seguro de si le has dado suficiente contexto?",
+      "options": [
+        { "id": "A", "text": "'Invéntate los datos que falten para terminar rápido'." },
+        { "id": "B", "text": "'Antes de responder, hazme las 3 o 4 preguntas que necesites para darme una respuesta excelente'." },
+        { "id": "C", "text": "'Responde en una sola palabra'." },
+        { "id": "D", "text": "'Usa el lenguaje más técnico posible'." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pedirle a la IA que te pregunte antes de redactar hace que detecte qué información clave falta y mejora muchísimo el resultado final.",
+      "examFrequency": "Media"
+    },
+    {
+      "id": "ia-q-10",
+      "topicId": "tema-4",
+      "topicTitle": "Tema 4: Privacidad, RGPD y Datos de Clientes",
+      "questionNumber": 10,
+      "question": "¿Cuál de estos datos NUNCA debes pegar en una cuenta gratuita y pública de IA?",
+      "options": [
+        { "id": "A", "text": "Una pregunta general sobre qué significa 'regla proporcional'." },
+        { "id": "B", "text": "Un parte de siniestro con nombre completo, DNI, matrícula e informe médico de un cliente." },
+        { "id": "C", "text": "Un texto anónimo sobre 'Cliente A' al que le vence el seguro de hogar." },
+        { "id": "D", "text": "Un condicionado general público descargado de la web de una aseguradora." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Los datos personales identificables y especialmente los informes médicos (categoría especial en el RGPD) nunca deben subirse a chats gratuitos o públicos sin anonimizar.",
+      "examFrequency": "Muy Alta",
+      "trapInsight": "Recuerda la regla de oro: anonimiza en 30 segundos antes de pegar cualquier caso real."
+    },
+    {
+      "id": "ia-q-11",
+      "topicId": "tema-4",
+      "topicTitle": "Tema 4: Privacidad, RGPD y Datos de Clientes",
+      "questionNumber": 11,
+      "question": "¿En qué consiste la regla de 'anonimización en 30 segundos'?",
+      "options": [
+        { "id": "A", "text": "Usar un seudónimo al abrir tu propia cuenta de correo." },
+        { "id": "B", "text": "Sustituir nombres por 'Cliente A' y eliminar DNI, IBAN, teléfonos, matrículas y direcciones exactas antes de pegar el texto en la IA." },
+        { "id": "C", "text": "Borrar el historial del navegador al final de la semana." },
+        { "id": "D", "text": "Enviar los correos sin firma de la gestoría." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Al eliminar cualquier dato que identifique a la persona real antes de consultar la IA, aprovechas toda su potencia para redactar u ordenar el texto cumpliendo el RGPD.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-12",
+      "topicId": "tema-4",
+      "topicTitle": "Tema 4: Privacidad, RGPD y Datos de Clientes",
+      "questionNumber": 12,
+      "question": "¿Qué ajuste básico de privacidad conviene revisar en tu cuenta de IA nada más empezar?",
+      "options": [
+        { "id": "A", "text": "Poner el fondo de pantalla en modo oscuro." },
+        { "id": "B", "text": "Desactivar la opción que permite usar tus conversaciones para entrenar el modelo." },
+        { "id": "C", "text": "Activar las notificaciones sonoras." },
+        { "id": "D", "text": "Cambiar el idioma a inglés." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Desactivar el entrenamiento con tus conversaciones en la configuración de privacidad es una medida esencial de higiene digital en cualquier oficina.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-13",
+      "topicId": "tema-5",
+      "topicTitle": "Tema 5: Cómo Elegir tus Primeras Herramientas sin Volverte Loco",
+      "questionNumber": 13,
+      "question": "Si estás empezando desde cero en tu gestoría, ¿cuál es la estrategia recomendada para elegir herramientas de IA?",
+      "options": [
+        { "id": "A", "text": "Contratar 5 suscripciones de pago distintas el primer día." },
+        { "id": "B", "text": "Elegir 1 sola herramienta generalista (como ChatGPT, Claude o Gemini) y dominarla en 1 tarea diaria antes de añadir más." },
+        { "id": "C", "text": "Esperar varios años hasta que solo exista una herramienta en el mercado." },
+        { "id": "D", "text": "Aprender primero programación en Python." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "La regla del 1 x 1 evita el agobio tecnológico: dominar una sola herramienta en un problema concreto genera resultados reales desde la primera semana.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-14",
+      "topicId": "tema-5",
+      "topicTitle": "Tema 5: Cómo Elegir tus Primeras Herramientas sin Volverte Loco",
+      "questionNumber": 14,
+      "question": "¿Por qué resulta especialmente útil NotebookLM para una gestoría de seguros?",
+      "options": [
+        { "id": "A", "text": "Porque emite pólizas directamente conectadas a todas las aseguradoras." },
+        { "id": "B", "text": "Porque responde basándose únicamente en los PDFs que tú subes (como condicionados generales genéricos) y te cita el fragmento exacto." },
+        { "id": "C", "text": "Porque sustituye a WhatsApp y al teléfono de la oficina." },
+        { "id": "D", "text": "Porque solo sirve para editar fotografías de siniestros." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Al limitarse estrictamente a los documentos que le aportas y mostrar citas exactas, NotebookLM reduce drásticamente las alucinaciones al consultar manuales y condicionados.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-15",
+      "topicId": "tema-5",
+      "topicTitle": "Tema 5: Cómo Elegir tus Primeras Herramientas sin Volverte Loco",
+      "questionNumber": 15,
+      "question": "¿Cuándo tiene más sentido plantearse pasar de una cuenta gratuita a una suscripción profesional de IA?",
+      "options": [
+        { "id": "A", "text": "Antes de haber probado si realmente la usas en tu trabajo." },
+        { "id": "B", "text": "Cuando ya la usas a diario, necesitas subir archivos más grandes o buscas mayores garantías de privacidad empresarial." },
+        { "id": "C", "text": "Nunca, las versiones profesionales no aportan nada diferente." },
+        { "id": "D", "text": "Solo si tu gestoría tiene más de 500 empleados." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Primero conviene validar el hábito con versiones gratuitas (y datos anonimizados) y dar el salto a planes profesionales cuando el uso diario y la privacidad empresarial lo justifiquen.",
+      "examFrequency": "Media"
+    },
+    {
+      "id": "ia-q-16",
+      "topicId": "tema-6",
+      "topicTitle": "Tema 6: Atención al Cliente por Email, Teléfono y WhatsApp",
+      "questionNumber": 16,
+      "question": "Un cliente escribe enfadado por una subida de prima en su seguro de hogar. ¿Cómo te ayuda mejor la IA en ese momento?",
+      "options": [
+        { "id": "A", "text": "Respondiéndole automáticamente sin que tú leas el mensaje." },
+        { "id": "B", "text": "Preparándote un borrador empático, sereno y claro (a partir del caso anonimizado) que tú personalizas antes de enviar." },
+        { "id": "C", "text": "Copiando y pegando artículos legales de dos páginas." },
+        { "id": "D", "text": "Diciéndole al cliente que busque otra gestoría." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "La IA te quita el bloqueo inicial y ayuda a mantener un tono sereno y constructivo, mientras tú aportas el toque humano y la solución comercial.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-17",
+      "topicId": "tema-6",
+      "topicTitle": "Tema 6: Atención al Cliente por Email, Teléfono y WhatsApp",
+      "questionNumber": 17,
+      "question": "¿Qué debes hacer SIEMPRE antes de enviar un email o WhatsApp redactado con ayuda de la IA?",
+      "options": [
+        { "id": "A", "text": "Enviarlo tal cual para no perder ni un segundo." },
+        { "id": "B", "text": "Leerlo, comprobar los datos reales y ajustar 1 o 2 expresiones para que suene a tu forma natural de hablar." },
+        { "id": "C", "text": "Añadir tecnicismos aseguradores para que parezca más serio." },
+        { "id": "D", "text": "Poner al final 'Mensaje generado por un robot'." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "El toque humano final garantiza exactitud y cercanía, evitando frases artificiales que el cliente percibiría como frías o impersonales.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-18",
+      "topicId": "tema-6",
+      "topicTitle": "Tema 6: Atención al Cliente por Email, Teléfono y WhatsApp",
+      "questionNumber": 18,
+      "question": "¿Para qué resulta especialmente útil pedirle a la IA 'explícame esto sin tecnicismos'?",
+      "options": [
+        { "id": "A", "text": "Para reducir el tamaño del archivo PDF." },
+        { "id": "B", "text": "Para traducir conceptos como infraseguro, carencia o regla proporcional a ejemplos cotidianos que el cliente entienda a la primera." },
+        { "id": "C", "text": "Para ocultar exclusiones al cliente." },
+        { "id": "D", "text": "Solo sirve para seguros de coche." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Traducir jerga aseguradora a lenguaje claro genera confianza, evita malentendidos futuros en caso de siniestro y ahorra llamadas repetidas.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-19",
+      "topicId": "tema-7",
+      "topicTitle": "Tema 7: Lectura Rápida de Pólizas, Condicionados y Comparativas",
+      "questionNumber": 19,
+      "question": "Al pedirle a la IA que resuma un condicionado general de 70 páginas, ¿qué instrucción adicional te facilita verificar la información en segundos?",
+      "options": [
+        { "id": "A", "text": "'No menciones ninguna página para que quede más limpio'." },
+        { "id": "B", "text": "'Indica siempre el apartado o número de página del documento donde aparece cada dato'." },
+        { "id": "C", "text": "'Completa con internet lo que no venga en el PDF'." },
+        { "id": "D", "text": "'Resume todo en una sola frase'." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pedir la referencia exacta de cláusula o página te permite ir directo al original y verificar en segundos que el resumen es fiel al documento.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-20",
+      "topicId": "tema-7",
+      "topicTitle": "Tema 7: Lectura Rápida de Pólizas, Condicionados y Comparativas",
+      "questionNumber": 20,
+      "question": "¿Qué precaución obligatoria debes tomar cuando la IA te prepara una tabla comparativa entre 3 presupuestos de seguros?",
+      "options": [
+        { "id": "A", "text": "Ninguna, las tablas generadas por IA nunca contienen errores numéricos." },
+        { "id": "B", "text": "Comprobar cada cifra, capital, franquicia y exclusión frente a los documentos originales antes de enviarla al cliente." },
+        { "id": "C", "text": "Quitar la columna de precio para que el cliente no compare." },
+        { "id": "D", "text": "Incluir el DNI del cliente en el encabezado de la petición al chat gratuito." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "La IA puede mezclar un límite o redondear una cifra; verificar los importes en los presupuestos originales es imprescindible antes de asesorar al cliente.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-21",
+      "topicId": "tema-7",
+      "topicTitle": "Tema 7: Lectura Rápida de Pólizas, Condicionados y Comparativas",
+      "questionNumber": 21,
+      "question": "¿Se puede subir un condicionado general público (sin datos personales de ningún cliente) a una herramienta como NotebookLM?",
+      "options": [
+        { "id": "A", "text": "Sí, porque es un documento genérico sin datos personales identificables." },
+        { "id": "B", "text": "No, está prohibido subir cualquier PDF a herramientas de IA." },
+        { "id": "C", "text": "Solo si antes lo pasas a mano a un archivo de Excel." },
+        { "id": "D", "text": "Solo si tiene menos de 2 páginas." }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Los condicionados generales públicos y folletos comerciales no contienen datos personales protegidos por el RGPD, por lo que son ideales para trabajar con NotebookLM.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-22",
+      "topicId": "tema-8",
+      "topicTitle": "Tema 8: Apoyo en la Gestión de Siniestros y Reclamaciones",
+      "questionNumber": 22,
+      "question": "Un cliente te manda 4 mensajes desordenados contando una fuga de agua en su cocina. ¿Cómo puedes aprovechar la IA?",
+      "options": [
+        { "id": "A", "text": "Pide a la IA (con el texto anonimizado) una cronología ordenada para abrir el expediente y un checklist de fotos y documentos para pedirle al cliente." },
+        { "id": "B", "text": "Pide a la IA que perite los daños sin ver fotos ni enviar perito." },
+        { "id": "C", "text": "Pega el DNI, dirección y teléfono del cliente en un chat gratuito." },
+        { "id": "D", "text": "En siniestros la IA no tiene ninguna utilidad práctica." }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Estructurar relatos caóticos y generar checklists claros ahorra tiempo administrativo y evita olvidos que retrasan la tramitación.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-23",
+      "topicId": "tema-8",
+      "topicTitle": "Tema 8: Apoyo en la Gestión de Siniestros y Reclamaciones",
+      "questionNumber": 23,
+      "question": "¿Qué ventaja tiene crear con IA una biblioteca de 5 checklists de siniestros frecuentes (agua, robo, auto, lunas, RC) en la oficina?",
+      "options": [
+        { "id": "A", "text": "Permite que cualquier compañero pida siempre la documentación completa a la primera y reduce retrasos." },
+        { "id": "B", "text": "Elimina la necesidad de hablar con las compañías aseguradoras." },
+        { "id": "C", "text": "Sustituye al perito en todos los casos." },
+        { "id": "D", "text": "Solo sirve para empresas de más de 100 trabajadores." }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Estandarizar los documentos necesarios por tipo de siniestro acelera la apertura y hace que todo el equipo trabaje con el mismo nivel de calidad.",
+      "examFrequency": "Media"
+    },
+    {
+      "id": "ia-q-24",
+      "topicId": "tema-8",
+      "topicTitle": "Tema 8: Apoyo en la Gestión de Siniestros y Reclamaciones",
+      "questionNumber": 24,
+      "question": "Cuando un siniestro lleva semanas sin respuesta de la compañía, ¿cómo conviene redactar el correo de seguimiento con IA?",
+      "options": [
+        { "id": "A", "text": "Con tono agresivo e insultos para presionar." },
+        { "id": "B", "text": "Profesional, educado pero firme, indicando fechas clave y pidiendo una actualización concreta (verificando siempre referencias antes de enviar)." },
+        { "id": "C", "text": "Sin indicar fechas ni qué documentación se aportó." },
+        { "id": "D", "text": "Dejando que la IA invente el número de expediente." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Un escrito claro, ordenado y firme consigue respuestas mucho más rápidas que un correo improvisado o demasiado emocional.",
+      "examFrequency": "Media"
+    },
+    {
+      "id": "ia-q-25",
+      "topicId": "tema-9",
+      "topicTitle": "Tema 9: Organización de Oficina, Excel y Gestión Documental",
+      "questionNumber": 25,
+      "question": "Quieres crear una fórmula en Excel para marcar pólizas que vencen en menos de 30 días, pero no sabes fórmulas. ¿Cuál es la forma segura y eficaz de pedirla a la IA?",
+      "options": [
+        { "id": "A", "text": "Subir tu Excel completo con todos los clientes y sus cuentas bancarias al chat gratuito." },
+        { "id": "B", "text": "Describir solo qué columnas tienes (sin datos de clientes) e indicar que tu Excel está en español y usa punto y coma." },
+        { "id": "C", "text": "Renunciar a usar Excel y revisarlo todo en papel." },
+        { "id": "D", "text": "Pedirle la fórmula en japonés." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "La IA solo necesita conocer la estructura de columnas (ej. 'Columna C = fecha de vencimiento') y el idioma de tu Excel para darte la fórmula lista para pegar sin exponer ningún dato real.",
+      "examFrequency": "Muy Alta"
+    },
+    {
+      "id": "ia-q-26",
+      "topicId": "tema-9",
+      "topicTitle": "Tema 9: Organización de Oficina, Excel y Gestión Documental",
+      "questionNumber": 26,
+      "question": "¿Qué puedes hacer si una fórmula de Excel que te dio la IA muestra un error al pegarla?",
+      "options": [
+        { "id": "A", "text": "Reiniciar el ordenador." },
+        { "id": "B", "text": "Copiar el mensaje de error en el chat y pedirle que la corrija para Excel en español." },
+        { "id": "C", "text": "Borrar toda la hoja de cálculo." },
+        { "id": "D", "text": "Asumir que tu ordenador no es compatible con Excel." }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Los errores de fórmulas suelen deberse a comas vs. puntos y comas o nombres en inglés/español; pegar el error en el chat lo resuelve en segundos.",
+      "examFrequency": "Media"
+    },
+    {
+      "id": "ia-q-27",
+      "topicId": "tema-9",
+      "topicTitle": "Tema 9: Organización de Oficina, Excel y Gestión Documental",
+      "questionNumber": 27,
+      "question": "¿Qué uso organizativo muy práctico tiene la IA tras una reunión interna del equipo de la gestoría?",
+      "options": [
+        { "id": "A", "text": "Convertir notas rápidas y desordenadas en un acta clara con acuerdos, tareas y responsables." },
+        { "id": "B", "text": "Decidir los salarios del equipo automáticamente." },
+        { "id": "C", "text": "Publicar las notas internas en redes sociales." },
+        { "id": "D", "text": "Ninguno, la IA solo sirve para clientes externos." }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Transformar apuntes sueltos en actas accionables y protocolos internos ahorra tiempo y evita malentendidos dentro del equipo.",
+      "examFrequency": "Media"
+    },
+    {
+      "id": "ia-q-28",
+      "topicId": "tema-10",
+      "topicTitle": "Tema 10: Primeros Pasos hacia la Automatización y tu Plan de 30 Días",
+      "questionNumber": 28,
+      "question": "¿Cuál es la diferencia entre el Nivel 1 (IA Asistida) y el Nivel 2 (Automatización) en una gestoría?",
+      "options": [
+        { "id": "A", "text": "En el Nivel 1 usas el chat manualmente para redactar o resumir; en el Nivel 2 conectas tus herramientas para que pasos repetitivos ocurran solos bajo supervisión." },
+        { "id": "B", "text": "El Nivel 1 solo funciona en móviles y el Nivel 2 solo en ordenadores." },
+        { "id": "C", "text": "Son exactamente lo mismo." },
+        { "id": "D", "text": "El Nivel 2 significa no revisar nunca nada." }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Primero se domina la IA asistida en el día a día y, una vez identificados los procesos repetitivos, se da el paso a automatizar flujos conectados.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-29",
+      "topicId": "tema-10",
+      "topicTitle": "Tema 10: Primeros Pasos hacia la Automatización y tu Plan de 30 Días",
+      "questionNumber": 29,
+      "question": "¿Cuál de estas combinaciones recoge áreas prioritarias reales donde una gestoría de seguros ahorra más horas con IA?",
+      "options": [
+        { "id": "A", "text": "Renovaciones y pólizas, gestión de siniestros, atención al cliente y gestión documental." },
+        { "id": "B", "text": "Diseño de videojuegos y edición de cine." },
+        { "id": "C", "text": "Reparación física de vehículos en taller." },
+        { "id": "D", "text": "Ninguna, el sector asegurador no puede usar IA." }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Renovaciones, siniestros, atención al cliente, gestión documental, captación y análisis de cartera son las 6 áreas con mayor retorno práctico en una gestoría de seguros.",
+      "examFrequency": "Alta"
+    },
+    {
+      "id": "ia-q-30",
+      "topicId": "tema-10",
+      "topicTitle": "Tema 10: Primeros Pasos hacia la Automatización y tu Plan de 30 Días",
+      "questionNumber": 30,
+      "question": "¿Cuál es el objetivo final real de introducir la IA en una gestoría de seguros tradicional?",
+      "options": [
+        { "id": "A", "text": "Eliminar el trato humano con los clientes." },
+        { "id": "B", "text": "Complicar el trabajo con programas difíciles." },
+        { "id": "C", "text": "Reducir trabajo mecánico repetitivo para ganar tiempo de calidad, asesorar mejor y estar más cerca del cliente." },
+        { "id": "D", "text": "Sustituir todas las decisiones profesionales por respuestas automáticas." }
+      ],
+      "correctOptionId": "C",
+      "explanation": "En seguros la confianza personal lo es todo: la IA elimina tareas repetitivas para que tú y tu equipo podáis dedicar más tiempo al asesoramiento cercano.",
+      "examFrequency": "Muy Alta"
+    }
+  ]
+}

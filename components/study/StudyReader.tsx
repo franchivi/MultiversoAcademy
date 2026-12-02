@@ -26,25 +26,30 @@ import {
 
 interface StudyReaderProps {
   courseId: string;
+  courseType?: "oposicion" | "profesional";
   topic: Topic;
   moduleTitle: string;
-  isCompletedInitially: boolean;
+  isCompletedInitially?: boolean;
   prevTopicId?: string | null;
   nextTopicId?: string | null;
   notebooklmUrl?: string;
   audioOverviewUrl?: string;
+  showProtocolGuide?: boolean;
 }
 
 export function StudyReader({
   courseId,
+  courseType = "oposicion",
   topic,
   moduleTitle,
-  isCompletedInitially,
+  isCompletedInitially = false,
   prevTopicId,
   nextTopicId,
-  notebooklmUrl = "https://notebook.google.com/notebook/5ddbbb1e-33f8-40ac-a5a4-8cd23037d042",
-  audioOverviewUrl = "/audio/claves_cuidador.m4a",
+  notebooklmUrl,
+  audioOverviewUrl,
+  showProtocolGuide = false,
 }: StudyReaderProps) {
+  const isProfessional = courseType === "profesional";
   const [isCompleted, setIsCompleted] = useState(isCompletedInitially);
   const [showMindsetAlerts, setShowMindsetAlerts] = useState(true);
 
@@ -79,7 +84,7 @@ export function StudyReader({
                 <span className="text-[10px]">↗</span>
               </a>
             )}
-            <ProtocolGuideModal />
+            {showProtocolGuide && <ProtocolGuideModal />}
             <GlossaryDrawer glossary={topic.glossary} />
             <Button
               variant={isCompleted ? "secondary" : "outline"}
@@ -151,7 +156,7 @@ export function StudyReader({
             <BrainCircuit className="w-4 h-4" />
           </div>
           <h3 className="font-bold text-sm sm:text-base text-indigo-950 dark:text-indigo-200">
-            Resumen Ejecutivo &amp; Puntos Clave de Examen
+            {isProfessional ? "Resumen Ejecutivo & Ideas Clave del Tema" : "Resumen Ejecutivo & Puntos Clave de Examen"}
           </h3>
         </div>
         <ul className="space-y-2.5">
@@ -164,14 +169,14 @@ export function StudyReader({
         </ul>
       </section>
 
-      {/* Mindset de Opositor / Alerta de Preguntas Trampa */}
+      {/* Mindset de Opositor / Buenas prácticas */}
       {topic.mindsets && topic.mindsets.length > 0 && (
         <section className="rounded-2xl border border-rose-200/80 dark:border-rose-900/40 bg-rose-50/50 dark:bg-rose-950/20 p-4 sm:p-6 space-y-3">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <ShieldAlert className="w-4 h-4 sm:w-5 sm:h-5 text-rose-600 dark:text-rose-400 shrink-0" />
               <h3 className="font-bold text-xs sm:text-sm uppercase tracking-wider text-rose-900 dark:text-rose-200">
-                Mentalidad de Examen &quot;Evita Trampas&quot;
+                {isProfessional ? "Reglas Prácticas para tu Gestoría" : 'Mentalidad de Examen "Evita Trampas"'}
               </h3>
             </div>
             <button
@@ -189,7 +194,7 @@ export function StudyReader({
                   key={idx}
                   className="flex items-start gap-2.5 text-xs sm:text-sm text-rose-950 dark:text-rose-200 leading-relaxed bg-white/70 dark:bg-slate-900/60 p-3 rounded-xl border border-rose-200/60 dark:border-rose-900/40"
                 >
-                  <span className="font-bold text-rose-600 text-xs mt-0.5 shrink-0">⚠️</span>
+                  <span className="font-bold text-rose-600 text-xs mt-0.5 shrink-0">{isProfessional ? "💡" : "⚠️"}</span>
                   <span>{item}</span>
                 </div>
               ))}
@@ -200,26 +205,71 @@ export function StudyReader({
 
       {/* Main Core Content Sections with Callouts */}
       <section className="space-y-8 sm:space-y-10 pt-2">
-        {topic.sections.map((section) => (
-          <div key={section.id} className="space-y-3 sm:space-y-4">
-            <h2 className="text-lg sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100 pb-2 border-b border-slate-100 dark:border-slate-800">
-              {section.title}
-            </h2>
-            
-            <div className="study-prose text-slate-700 dark:text-slate-300 leading-relaxed whitespace-pre-line text-sm sm:text-base">
-              {section.content}
-            </div>
+        {topic.sections.map((section) => {
+          const sectionAny = section as unknown as {
+            content: string | string[];
+            callouts?: typeof section.callouts;
+            callout?: NonNullable<typeof section.callouts>[number];
+          };
+          const normalizedContent = Array.isArray(sectionAny.content)
+            ? sectionAny.content.join("\n\n")
+            : sectionAny.content;
+          const normalizedCallouts =
+            sectionAny.callouts && sectionAny.callouts.length > 0
+              ? sectionAny.callouts
+              : sectionAny.callout
+                ? [sectionAny.callout]
+                : [];
 
-            {section.callouts && section.callouts.length > 0 && (
-              <div className="space-y-3 sm:space-y-4 pt-2">
-                {section.callouts.map((callout) => (
-                  <CalloutBox key={callout.id} callout={callout} />
-                ))}
+          return (
+            <div key={section.id} className="space-y-3 sm:space-y-4">
+              <h2 className="text-lg sm:text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100 pb-2 border-b border-slate-100 dark:border-slate-800">
+                {section.title}
+              </h2>
+              
+              <div className="study-prose text-slate-700 dark:text-slate-300 leading-relaxed whitespace-pre-line text-sm sm:text-base">
+                {normalizedContent}
               </div>
-            )}
-          </div>
-        ))}
+
+              {normalizedCallouts.length > 0 && (
+                <div className="space-y-3 sm:space-y-4 pt-2">
+                  {normalizedCallouts.map((callout, cIdx) => (
+                    <CalloutBox
+                      key={callout.id || `${section.id}-callout-${cIdx}`}
+                      callout={callout}
+                      courseType={courseType}
+                    />
+                  ))}
+                </div>
+              )}
+            </div>
+          );
+        })}
       </section>
+
+      {/* Inline Glossary Summary for Professional / Beginner Courses */}
+      {isProfessional && topic.glossary && topic.glossary.length > 0 && (
+        <section className="rounded-2xl border border-amber-200/80 dark:border-amber-900/40 bg-amber-50/40 dark:bg-amber-950/15 p-4 sm:p-6 space-y-3">
+          <h3 className="font-bold text-sm sm:text-base text-amber-950 dark:text-amber-200">
+            Diccionario Rápido de este Tema (Sin Tecnicismos)
+          </h3>
+          <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {topic.glossary.map((item, idx) => (
+              <div
+                key={idx}
+                className="rounded-xl bg-white/80 dark:bg-slate-900/60 border border-amber-200/50 dark:border-amber-900/30 p-3 space-y-1"
+              >
+                <dt className="font-bold text-xs sm:text-sm text-amber-800 dark:text-amber-300">
+                  {item.term}
+                </dt>
+                <dd className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  {item.definition}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
 
       {/* Bottom Completion & Navigation Bar */}
       <div className="pt-6 sm:pt-8 border-t border-slate-200 dark:border-slate-800 space-y-6">
@@ -231,7 +281,9 @@ export function StudyReader({
               ¿Listo para afianzar este tema?
             </h4>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
-              Haz un test con las preguntas oficiales de examen comentadas por NotebookLM.
+              {isProfessional
+                ? "Comprueba lo aprendido con preguntas prácticas pensadas para el día a día en tu gestoría."
+                : "Haz un test con las preguntas oficiales de examen comentadas por NotebookLM."}
             </p>
           </div>
           <Link href={`/courses/${courseId}/quiz?topicId=${topic.id}`} className="shrink-0">

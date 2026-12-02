@@ -3,7 +3,14 @@
 import { StudyCallout } from "@/types/course";
 import { Sparkles, HelpCircle, AlertOctagon, BrainCircuit } from "lucide-react";
 
-export function CalloutBox({ callout }: { callout: StudyCallout }) {
+export function CalloutBox({
+  callout,
+  courseType = "oposicion",
+}: {
+  callout: StudyCallout;
+  courseType?: "oposicion" | "profesional";
+}) {
+  const isProfessional = courseType === "profesional";
   const configs = {
     key_point: {
       border: "border-indigo-200 dark:border-indigo-800/80",
@@ -11,7 +18,7 @@ export function CalloutBox({ callout }: { callout: StudyCallout }) {
       titleColor: "text-indigo-900 dark:text-indigo-200",
       iconColor: "text-indigo-600 dark:text-indigo-400",
       icon: Sparkles,
-      tag: "PUNTO CLAVE NOTEBOOKLM"
+      tag: isProfessional ? "PUNTO CLAVE" : "PUNTO CLAVE NOTEBOOKLM"
     },
     exam_faq: {
       border: "border-emerald-200 dark:border-emerald-800/80",
@@ -19,7 +26,7 @@ export function CalloutBox({ callout }: { callout: StudyCallout }) {
       titleColor: "text-emerald-900 dark:text-emerald-200",
       iconColor: "text-emerald-600 dark:text-emerald-400",
       icon: HelpCircle,
-      tag: "PREGUNTA RECURRENTE DE EXAMEN"
+      tag: isProfessional ? "CASO PRÁCTICO EN GESTORÍA" : "PREGUNTA RECURRENTE DE EXAMEN"
     },
     trap_warning: {
       border: "border-rose-200 dark:border-rose-800/80",
@@ -27,7 +34,7 @@ export function CalloutBox({ callout }: { callout: StudyCallout }) {
       titleColor: "text-rose-900 dark:text-rose-200",
       iconColor: "text-rose-600 dark:text-rose-400",
       icon: AlertOctagon,
-      tag: "PREGUNTA TRAMPA / ALERTA OPOSITOR"
+      tag: isProfessional ? "ERROR FRECUENTE / ALERTA" : "PREGUNTA TRAMPA / ALERTA OPOSITOR"
     },
     notebooklm_insight: {
       border: "border-violet-200 dark:border-violet-800/80",
@@ -35,7 +42,7 @@ export function CalloutBox({ callout }: { callout: StudyCallout }) {
       titleColor: "text-violet-900 dark:text-violet-200",
       iconColor: "text-violet-600 dark:text-violet-400",
       icon: BrainCircuit,
-      tag: "SÍNTESIS NOTEBOOKLM"
+      tag: isProfessional ? "CONSEJO PRÁCTICO" : "SÍNTESIS NOTEBOOKLM"
     }
   };
 

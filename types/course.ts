@@ -63,7 +63,8 @@ export interface Course {
   subtitle: string;
   description: string;
   category: string;
-  status: 'active' | 'coming_soon';
+  courseType?: "oposicion" | "profesional";
+  status: "active" | "coming_soon";
   bannerBadge?: string;
   iconName: string;
   totalTopics: number;
@@ -73,6 +74,8 @@ export interface Course {
   notebooklmUrl?: string;
   audioOverviewUrl?: string;
   infographicUrl?: string;
+  pdfUrl?: string;
+  pdfDownloadName?: string;
   examStructure?: {
     totalQuestions: number;
     timeMinutes: number;

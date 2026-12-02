@@ -1,11 +1,13 @@
 import { Course, Topic } from "@/types/course";
 import { QuizQuestion } from "@/types/quiz";
+import cursoIaSegurosData from "./curso-ia-seguros.json";
 import curso1Data from "./curso-1.json";
 import curso2Data from "./curso-2.json";
 import curso3Data from "./curso-3.json";
 
 // Cast imported JSON data to typed structures
 const coursesDatabase: Record<string, Course & { questions?: QuizQuestion[] }> = {
+  "ia-gestoria-seguros": cursoIaSegurosData as unknown as Course & { questions: QuizQuestion[] },
   "curso-1": curso1Data as unknown as Course & { questions: QuizQuestion[] },
   "curso-2": curso2Data as unknown as Course & { questions: QuizQuestion[] },
   "curso-3": curso3Data as unknown as Course & { questions: QuizQuestion[] }

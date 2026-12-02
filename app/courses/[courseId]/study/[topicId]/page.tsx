@@ -68,11 +68,15 @@ export default function StudyTopicPage({ params }: PageProps) {
         {/* Study Reader Core */}
         <StudyReader
           courseId={courseId}
+          courseType={course.courseType}
           topic={topicData.topic}
           moduleTitle={topicData.moduleTitle}
           isCompletedInitially={false}
           prevTopicId={prevTopicId}
           nextTopicId={nextTopicId}
+          notebooklmUrl={course.notebooklmUrl}
+          audioOverviewUrl={course.audioOverviewUrl}
+          showProtocolGuide={Boolean(course.infographicUrl)}
         />
       </div>
     </div>

@@ -38,19 +38,30 @@ export default function CourseIndexDashboard() {
     completedCount: 0,
     percent: 0,
   });
+  const [iaSegurosProgress, setIaSegurosProgress] = useState<{ completedCount: number; percent: number }>({
+    completedCount: 0,
+    percent: 0,
+  });
 
   useEffect(() => {
-    const p = getLocalCourseProgress("curso-1");
-    const count = p.completedTopicIds.length;
-    const total = 20;
+    const p1 = getLocalCourseProgress("curso-1");
+    const count1 = p1.completedTopicIds.length;
     setCurso1Progress({
-      completedCount: count,
-      percent: Math.round((count / total) * 100),
+      completedCount: count1,
+      percent: Math.round((count1 / 20) * 100),
+    });
+
+    const pIa = getLocalCourseProgress("ia-gestoria-seguros");
+    const countIa = pIa.completedTopicIds.length;
+    setIaSegurosProgress({
+      completedCount: countIa,
+      percent: Math.round((countIa / 10) * 100),
     });
   }, []);
 
   const categories = [
     { id: "all", label: "Todos los Cursos" },
+    { id: "ia", label: "IA para Empresas & Seguros" },
     { id: "sociosanitario", label: "Sociosanitario & Sanidad" },
     { id: "administracion", label: "Administración Local & AGE" },
     { id: "activos", label: "Disponibles Ahora" },
@@ -64,6 +75,9 @@ export default function CourseIndexDashboard() {
 
     if (!matchesSearch) return false;
 
+    if (selectedCategory === "ia") {
+      return course.courseType === "profesional" || course.category.toLowerCase().includes("ia") || course.category.toLowerCase().includes("seguros");
+    }
     if (selectedCategory === "sociosanitario") {
       return course.category.toLowerCase().includes("diputación") || course.category.toLowerCase().includes("salud") || course.category.toLowerCase().includes("sanidad");
     }
@@ -77,6 +91,18 @@ export default function CourseIndexDashboard() {
     return true;
   });
 
+  const activeCoursesCount = allCourses.filter((c) => c.status === "active").length;
+  const comingSoonCount = allCourses.filter((c) => c.status !== "active").length;
+  const totalActiveTopics = allCourses
+    .filter((c) => c.status === "active")
+    .reduce((acc, c) => acc + (c.totalTopics || 0), 0);
+  const totalActiveQuestions = allCourses
+    .filter((c) => c.status === "active")
+    .reduce((acc, c) => acc + (c.totalQuestions || 0), 0);
+  const totalPracticalScenarios = allCourses
+    .filter((c) => c.status === "active")
+    .reduce((acc, c) => acc + (c.practicalScenarios?.length || 0), 0);
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-8 sm:space-y-12">
       
@@ -85,15 +111,15 @@ export default function CourseIndexDashboard() {
         <div className="relative z-10 max-w-3xl space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-semibold mono">
             <Sparkles className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-            <span className="truncate">Multiverso Academy · Convocatorias 2026</span>
+            <span className="truncate">Multiverso Academy · IA Práctica &amp; Oposiciones 2026</span>
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black font-display tracking-tight text-white leading-tight">
-            Índice de Cursos &amp; Oposiciones
+            Formación en IA para Empresas &amp; Oposiciones
           </h1>
 
           <p className="text-xs sm:text-base text-slate-300 leading-relaxed max-w-2xl">
-            Preparación intensiva de plazas públicas con temarios oficiales desglosados, baterías de preguntas tipo test explicadas, simulacros con penalización real y cuadernos asistidos por Inteligencia Artificial y NotebookLM.
+            Aprende Inteligencia Artificial desde cero aplicada a tu oficina (sin saber informática) o prepara oposiciones con temarios estructurados, casos prácticos reales y tests interactivos diseñados por Multiverso IA.
           </p>
 
           {/* Search Bar */}
@@ -124,58 +150,136 @@ export default function CourseIndexDashboard() {
             <Layers className="w-4 h-4 text-amber-500 shrink-0" />
           </div>
           <span className="mono text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100">
-            {allCourses.length} Oposiciones
+            {allCourses.length} Programas
           </span>
           <span className="text-[10px] sm:text-[11px] text-emerald-600 dark:text-emerald-400 block mt-1">
-            1 curso activo · 2 en preparación
+            {activeCoursesCount} cursos activos · {comingSoonCount} en preparación
           </span>
         </div>
 
         <div className="rounded-2xl border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#0f111a] p-4 sm:p-5 shadow-xs">
           <div className="flex items-center justify-between pb-1">
-            <span className="text-[11px] sm:text-xs text-slate-500">Temas Oficiales</span>
+            <span className="text-[11px] sm:text-xs text-slate-500">Temas Disponibles</span>
             <BookOpen className="w-4 h-4 text-violet-500 shrink-0" />
           </div>
           <span className="mono text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100">
-            20 Temas
+            {totalActiveTopics} Temas
           </span>
           <span className="text-[10px] sm:text-[11px] text-slate-500 block mt-1">
-            Desarrollo íntegro BOP/BOE
+            IA práctica + Temario oficial
           </span>
         </div>
 
         <div className="rounded-2xl border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#0f111a] p-4 sm:p-5 shadow-xs">
           <div className="flex items-center justify-between pb-1">
             <span className="text-[11px] sm:text-xs text-slate-500">Casos Prácticos</span>
-            <Stethoscope className="w-4 h-4 text-emerald-500 shrink-0" />
+            <BrainCircuit className="w-4 h-4 text-emerald-500 shrink-0" />
           </div>
           <span className="mono text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100">
-            9 Casos
+            {totalPracticalScenarios} Casos
           </span>
           <span className="text-[10px] sm:text-[11px] text-amber-600 dark:text-amber-400 block mt-1">
-            50% de la nota final
+            Gestoría de seguros &amp; clínicos
           </span>
         </div>
 
         <div className="rounded-2xl border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#0f111a] p-4 sm:p-5 shadow-xs">
           <div className="flex items-center justify-between pb-1">
-            <span className="text-[11px] sm:text-xs text-slate-500">Formato Examen</span>
-            <Clock className="w-4 h-4 text-sky-500 shrink-0" />
+            <span className="text-[11px] sm:text-xs text-slate-500">Preguntas Test</span>
+            <HelpCircle className="w-4 h-4 text-sky-500 shrink-0" />
           </div>
           <span className="mono text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100">
-            80 Preguntas
+            {totalActiveQuestions}+ Tests
           </span>
           <span className="text-[10px] sm:text-[11px] text-slate-500 block mt-1">
-            130 min · Penalización -0.33
+            Con explicaciones comentadas
           </span>
         </div>
       </section>
 
-      {/* Active Course Quick-Resume (if user has progress) */}
+      {/* FEATURED SECTION: IA PARA GESTORÍAS DE SEGUROS (NIVEL 0 - SIN INFORMÁTICA) */}
+      <section className="relative overflow-hidden rounded-3xl border border-indigo-500/35 bg-gradient-to-br from-indigo-500/12 via-white dark:via-[#0f111a] to-amber-500/10 p-5 sm:p-8 space-y-6 shadow-md">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-3 max-w-3xl">
+            <div className="flex flex-wrap items-center gap-2">
+              <Badge variant="indigo" className="mono text-[10px] gap-1">
+                <BrainCircuit className="w-3 h-3" />
+                Nuevo Apartado · Formación Empresas
+              </Badge>
+              <Badge variant="success" className="mono text-[10px]">
+                Nivel 0 · Sin Informática
+              </Badge>
+              <span className="text-xs text-slate-500 dark:text-slate-400">
+                Progreso: {iaSegurosProgress.completedCount}/10 temas ({iaSegurosProgress.percent}%)
+              </span>
+            </div>
+
+            <h2 className="font-display font-black text-xl sm:text-3xl text-slate-900 dark:text-slate-100 leading-tight">
+              IA desde Cero para Gestorías de Seguros
+            </h2>
+
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Pensado para profesionales de corredurías y gestorías que empiezan desde cero y <strong>no están puestos en informática</strong>. Aprende los conceptos clave sin tecnicismos, protege los datos de tus clientes (RGPD) y aplica la IA hoy mismo en pólizas, renovaciones, siniestros, atención por WhatsApp/email y Excel.
+            </p>
+          </div>
+
+          <div className="flex flex-col sm:flex-row lg:flex-col items-stretch gap-2.5 shrink-0 w-full lg:w-64">
+            <Link href="/courses/ia-gestoria-seguros" className="w-full">
+              <Button className="w-full gap-2 font-bold bg-gradient-to-r from-indigo-600 via-violet-600 to-indigo-700 hover:from-indigo-700 hover:to-violet-700 text-white border-0 shadow-md shadow-indigo-500/20 text-xs sm:text-sm py-2.5">
+                <span>Entrar al Curso de IA</span>
+                <ArrowRight className="w-4 h-4" />
+              </Button>
+            </Link>
+            <Link href="/courses/ia-gestoria-seguros/study/tema-1" className="w-full">
+              <Button variant="outline" className="w-full gap-2 border-indigo-500/35 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-500/10 text-xs sm:text-sm">
+                <BookOpen className="w-4 h-4" />
+                <span>Empezar Tema 1 (Nivel 0)</span>
+              </Button>
+            </Link>
+          </div>
+        </div>
+
+        {/* 4 Key Pillars for Non-Technical Insurance Staff */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-1">
+          <div className="rounded-2xl bg-white/80 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/[0.07] p-4 space-y-1">
+            <span className="mono text-[11px] font-bold text-indigo-600 dark:text-indigo-400">01 · SIN TECNICISMOS</span>
+            <h3 className="font-bold text-sm text-slate-900 dark:text-slate-100">Conceptos &amp; Diccionario</h3>
+            <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+              Qué es la IA, prompts, alucinaciones y la fórmula R-C-T-F explicados con metáforas de oficina.
+            </p>
+          </div>
+
+          <div className="rounded-2xl bg-white/80 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/[0.07] p-4 space-y-1">
+            <span className="mono text-[11px] font-bold text-rose-600 dark:text-rose-400">02 · PRIVACIDAD RGPD</span>
+            <h3 className="font-bold text-sm text-slate-900 dark:text-slate-100">Anonimizar en 30 Seg.</h3>
+            <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+              Qué puedes y qué NUNCA debes subir de clientes (DNI, IBAN, partes médicos) para trabajar seguro.
+            </p>
+          </div>
+
+          <div className="rounded-2xl bg-white/80 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/[0.07] p-4 space-y-1">
+            <span className="mono text-[11px] font-bold text-emerald-600 dark:text-emerald-400">03 · DÍA A DÍA REAL</span>
+            <h3 className="font-bold text-sm text-slate-900 dark:text-slate-100">Pólizas, Siniestros y WhatsApp</h3>
+            <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+              Subidas de prima, lectura rápida de condicionados, comparativas y checklists de siniestros.
+            </p>
+          </div>
+
+          <div className="rounded-2xl bg-white/80 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/[0.07] p-4 space-y-1">
+            <span className="mono text-[11px] font-bold text-amber-600 dark:text-amber-400">04 · OFICINA &amp; PLAN 30 DÍAS</span>
+            <h3 className="font-bold text-sm text-slate-900 dark:text-slate-100">Excel y Automatización</h3>
+            <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+              Fórmulas de Excel en español normal, protocolos internos y hoja de ruta realista de 4 semanas.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Active Oposición Quick-Resume */}
       <section className="rounded-2xl border border-amber-500/30 bg-amber-500/10 dark:bg-amber-950/20 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="space-y-1">
           <div className="flex items-center gap-2">
-            <Badge variant="warning" className="mono text-[10px]">Curso Activo</Badge>
+            <Badge variant="warning" className="mono text-[10px]">Oposición Activa</Badge>
             <span className="text-xs text-slate-500 dark:text-slate-400">Tu progreso de preparación</span>
           </div>
           <h3 className="font-display font-bold text-base sm:text-lg text-slate-900 dark:text-slate-100">
@@ -233,7 +337,11 @@ export default function CourseIndexDashboard() {
               key={course.id}
               course={course}
               completedTopicsCount={
-                course.id === "curso-1" ? curso1Progress.completedCount : 0
+                course.id === "curso-1"
+                  ? curso1Progress.completedCount
+                  : course.id === "ia-gestoria-seguros"
+                    ? iaSegurosProgress.completedCount
+                    : 0
               }
             />
           ))}
